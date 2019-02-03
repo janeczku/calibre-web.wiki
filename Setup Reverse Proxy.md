@@ -1,0 +1,110 @@
+## Reverse Proxy
+
+Reverse proxy configuration examples for apache, nginx and IIS (on Windows) to use Calibre-Web:
+
+### nginx
+
+nginx configuration for a local server listening on port 8080, mapping Calibre-Web to /calibre:
+
+
+```
+http {
+    upstream calibre {
+        server  127.0.0.1:8083;
+    }
+    server {
+            client_max_body_size 20M;
+            location /calibre {
+                proxy_bind              $server_adress;
+                proxy_pass              http://127.0.0.1:8083;
+                proxy_set_header        Host            $http_host;
+                proxy_set_header        X-Forwarded-For $proxy_add_x_forwarded_for;
+                proxy_set_header        X-Scheme        $scheme;
+                proxy_set_header        X-Script-Name   /calibre;
+        }
+    }
+}
+```
+*Note: If using SSL in your reverse proxy on a non-standard port (e.g.12345), the following proxy_redirect line may be required:*
+```
+proxy_redirect http://$host/ https://$host:12345/;
+```
+
+### Apache 2.4
+
+Apache 2.4 configuration for a local server listening on port 443, mapping Calibre-Web to /calibre-web:
+
+The following modules have to be activated: headers, proxy, rewrite.
+```
+Listen 443
+
+<VirtualHost *:443>
+    SSLEngine on
+    SSLProxyEngine on
+    SSLCipherSuite ALL:!ADH:!EXPORT56:RC4+RSA:+HIGH:+MEDIUM:+LOW:+SSLv2:+EXP:+eNULL
+    SSLCertificateFile "C:\Apache24\conf\ssl\test.crt"
+    SSLCertificateKeyFile "C:\Apache24\conf\ssl\test.key"
+
+    <Location "/calibre-web" >
+        RequestHeader set X-SCRIPT-NAME /calibre-web
+        RequestHeader set X-SCHEME https
+        ProxyPass http://localhost:8083/
+        ProxyPassReverse http://localhost:8083/
+    </Location>
+</VirtualHost>
+```
+
+### Internet Information Service (IIS) 10
+
+First you need to install:
+The URL rewrite extension:\
+http://www.iis.net/downloads/microsoft/url-rewrite  
+and the application request routing:\
+https://www.iis.net/downloads/microsoft/application-request-routing  
+Enable the proxy stuff:\
+![Enable Proxy step1](images/iis_1.png)
+
+![Enable Proxy step2](images/iis_2.png)
+
+![Enable Proxy step3](images/iis_3.png)
+
+Go to your site and start URL-Rewriting:
+
+![url rewrite step1](images/iis_4.png)
+
+![url rewrite step1](images/iis_5.png)
+
+Add the server variable:
+
+![server variable](images/iis_6.png)
+
+(The local is comming on it's own) with UNDERSCORE and excact Name:
+"HTTP_X-SCRIPT_NAME"
+
+Then add Reverse Proxy Rules:
+
+![proxy rules step1variable](images/iis_7.png)
+
+![proxy rules step2](images/iis_8.png)
+
+Add the ip address and port of your calibre-web instance: e.g. http://127.0.0.1:8083
+
+Change the rule afterwards:
+
+![proxy rules step2](images/iis_9.png)
+
+Enter the folder you want to have calibre-web in (/calibre-web instead of ^might also works). End the name without a slash, otherwise a call to /calibre-web would go to nowhere. And Add the servervariable to the request and give it the same name as the folder above with starting slash (/calibre-web in my example, again without trailing slash)
+
+![proxy rules step2](images/iis_10.png)
+
+The rewrite rule should look like this:
+
+![proxy rules step2](images/iis_11.png)
+
+
+My web.config file looks like this:
+
+![proxy rules step2](images/iis_12.png)
+
+The crossed out sections aren't needed, they are leftovers from my experiments.
+
