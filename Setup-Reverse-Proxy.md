@@ -34,7 +34,7 @@ proxy_redirect http://$host/ https://$host:12345/;
 
 Apache 2.4 configuration for a local server listening on port 443, mapping Calibre-Web to /calibre-web:
 
-The following modules have to be activated: headers, proxy, rewrite.
+The following modules have to be activated: headers, proxy, proxy_http, rewrite.
 ```
 Listen 443
 
