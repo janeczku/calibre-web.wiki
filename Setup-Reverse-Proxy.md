@@ -15,7 +15,7 @@ http {
     server {
             client_max_body_size 20M;
             location /calibre {
-                proxy_bind              $server_adress;
+                proxy_bind              $server_addr;
                 proxy_pass              http://127.0.0.1:8083;
                 proxy_set_header        Host            $http_host;
                 proxy_set_header        X-Forwarded-For $proxy_add_x_forwarded_for;
