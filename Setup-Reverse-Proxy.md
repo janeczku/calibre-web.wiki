@@ -9,9 +9,6 @@ nginx configuration for a local server listening on port 8080, mapping Calibre-W
 
 ```
 http {
-    upstream calibre {
-        server  127.0.0.1:8083;
-    }
     server {
             client_max_body_size 20M;
             location /calibre {
