@@ -131,3 +131,5 @@ The read/unread status is now identical in Calibre and Calibre-Web
 ### Concurrent access (Calibre and Calibre-Web)
 
 
+### How to upload Covers in other formats than jpg
+
