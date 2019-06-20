@@ -24,7 +24,7 @@ Clear Admin section:
 Users can modify their Calibre-Web experience:
 ![User settings](images/User_settings.png)
 
-4 diffrent ebook readers are available
+4 different ebook readers are available
 * Epub:
 ![Epub reader](images/Reader_epub.png)
 * Comics (cbr, cbz and cbt are supported):
