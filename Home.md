@@ -12,7 +12,7 @@ Main page of Calibre-Web in alternative Caliblur! Theme
 Detailed book view:
 ![Book details](images/Book_details.png)
 
-Unique capabliltiy to edit books's metadata:
+Unique capability to edit books's metadata:
 ![Edit books](images/Book_edit.png)
 
 Advanced search for finding exactly the books you are searching for:
