@@ -27,7 +27,7 @@ Users can modify their Calibre-Web experience:
 4 diffrent ebook readers are available
 * Epub:
 ![Epub reader](images/Reader_epub.png)
-* Comics (cbr, cbz cbt are supported):
+* Comics (cbr, cbz and cbt are supported):
 ![Comic reader](images/Reader_comic.png)
 * Txt file reader and pdf reader
 
