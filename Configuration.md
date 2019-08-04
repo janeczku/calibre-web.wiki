@@ -80,7 +80,8 @@ To use google drive integration, you have to use the google developer console to
 8. First you need to enter a domain (this is the adress, if you want to access your server from the internet) for the gdrive callbacks:
 ![Domain verification](images/gdrive/verify_domain.png)
 
-9. Optional:If you want to use the "watch metadata.db function" you have to verify your domain with google. In this case, please press the search console link first, finish this procedure and enter the domain in this popup afterwards and save\
+9. Optional:If you want to use the "watch metadata.db function" you have to verify your domain with google. In this case, please press the search console link first, finish this procedure and enter the domain in this popup afterwards and save
+
 9. Otherwise please enter your domain name and click on enter 
 ![Domain verification](images/gdrive/domain_verify_screen.png)
 
