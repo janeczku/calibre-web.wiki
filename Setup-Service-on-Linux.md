@@ -2,7 +2,8 @@
 
 Create a file "cps.service" as root in the folder /etc/systemd/system with the following content:
 
-```[Unit]
+```
+[Unit]
 Description=Calibre-Web
 
 [Service]
