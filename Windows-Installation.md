@@ -11,6 +11,7 @@ Check if python is reachable via CMD\
 Create folder called "Calibre-Web" name whatever you like and extract the "Calibre-web" files into the folder
 
 Change directory to "C:\Calibre-Web", run the below command to install the requirements
+
 `pip install --target vendor -r requirements.txt`
 
 ### Using Windows Scheduler to auto-run application
