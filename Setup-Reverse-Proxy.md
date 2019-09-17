@@ -47,6 +47,7 @@ Listen 443
         RequestHeader set X-SCHEME https
         ProxyPass http://localhost:8083/
         ProxyPassReverse http://localhost:8083/
+        ProxyPassReverseCookiePath  "/"  "/calibre-web/"
     </Location>
 </VirtualHost>
 ```
