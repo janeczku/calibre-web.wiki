@@ -99,9 +99,9 @@ and add scope for '../auth/drive':
 ![Setup Credentials](images/gdrive/setup_credentials_oauth.png)
 
 13. Choose the app type: Web-application, enter in the field 'Authorized redirect URIs' the complete domain adress with the callback path: CALIBRE_WEB_URL/gdrive/callback\
-E.g.: For A https connection to example.com where Calibre-Web is located in the folder 'test' you have to enter:\
+E.g.: For a https connection to example.com where Calibre-Web is located in the folder 'test' you have to enter:
 https://example.com/test/gdrive/callback
-
+The address has to be public, localhost, http://internalServername or similar wont work. The field can't be empty.
 ![Web application](images/gdrive/web_app.png)
 
 14. Google is now presenting your client ID and your client secret. We just close the popup, we download the informations.
