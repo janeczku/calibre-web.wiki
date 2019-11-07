@@ -20,7 +20,7 @@ All settings of Calibre-Web are stored in the app.db in the root folder of the p
 I have succesfully tested the following OPDS-Reader:
 - Chunky on iOS (mainly for comics)
 - Marvin and Marvin3 on iOS
-- Calibre-companion on Android (Book downloads viewing book details are also supported with this reader even it's not using the standard opds features)
+- Calibre-companion on Android (Book downloads viewing book details are also supported with this reader even it's not using the standard opds features). Download is only working with anonymous browsing enabled
 - Kybook 1/2/3 on iOS
 - Megareader on iOS (download seems not to work)
 - moon+ on Android (Cover pictures are only displayed with anonymous browsing enabled, tested with v4.5.7)
@@ -28,7 +28,7 @@ I have succesfully tested the following OPDS-Reader:
 - Coolreader on Android (Cover pictures are not supported, tested with v3.2.29-1)
 - FBReader on Android (Cover pictures are only displayed with anonymous browsing enabled, tested with v3.0.8)
 
-I'm not using all the reader regulary, so issues might apear from time to time. If it's reported I'll try to fix it.
+I'm not using all the reader regular, so issues might appear from time to time. If it's reported I'll try to fix it.
 
 
 ### Download File / Cover not found problems
