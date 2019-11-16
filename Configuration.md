@@ -28,6 +28,7 @@ The nightly mode includes new features latest bugfixes, and of course newset bug
 
 You can set the loglevel of the integrated logfiles. Default is INFO, which is recommended for normal day use. DEBUG gives you more information, especially during converting books and sending e-mails. WARNING and ERROR are less noisy as all other settings and create almost no entries. The logfiles are rotating automatically after 10kbytes of logged information are reached. The 2 old versions are backuped.\
 You can specifiy a different name and different location for the logfile. logfile.log creates a logfile with this name in the Calibre-Web folder, where c:\bücher\log.log creates a logfile with the name log.log in the "bücher" folder on drive "c:". Please make sure Calibre-Web has write access to the folder you specify.
+On linux you can use "/dev/stderr" to log to standard-error or "/dev/stdout" to log to the standard output.
 
 ### Feature Configuration
 
