@@ -28,6 +28,8 @@ I have succesfully tested the following OPDS-Reader:
 - Coolreader on Android (Cover pictures are not supported, tested with v3.2.29-1)
 - FBReader on Android (Cover pictures are only displayed with anonymous browsing enabled, tested with v3.0.8)
 
+- Koreader on Kobo (https://github.com/koreader/koreader) has a compatible OPDS browser.
+
 I'm not using all the reader regular, so issues might appear from time to time. If it's reported I'll try to fix it.
 
 
