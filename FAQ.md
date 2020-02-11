@@ -98,7 +98,7 @@ I case you entered invalid key files for accessing calibre-web through https, th
 
 ### Arrange and fill Shelfs 
 
-Shelfs can be filled book by book on the corresponding detail page. Books can be massadded from the result of an adavned search. Third option for adding many books at one time to a shelf is using a script like the [cps-mass-adder script](https://github.com/OzzieIsaacs/cps-shelf-adder). The order of books in a shelf can be rearranged on the shelf edit page via drag 'n drop. 
+Shelfs can be filled book by book on the corresponding detail page. Books can be massadded from the result of an advanced search. Third option for adding many books at one time to a shelf is using a script like the [cps-mass-adder script](https://github.com/OzzieIsaacs/cps-shelf-adder). The order of books in a shelf can be rearranged on the shelf edit page via drag 'n drop. 
 
 
 ### Send to kindle with guest account
