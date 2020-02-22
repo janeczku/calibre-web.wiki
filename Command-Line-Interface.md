@@ -11,6 +11,7 @@ Currently supported are several options, which are useful for running multiple i
 `-i ip-address` limits the listening address of the server to the given ip-address\
 `-s user:password` tbd
 
+Starting Calibre-Web with `-k "" -c ""`, deactivates the ssl-server, it falls back to non-ssl, so you can change the ssl settings. 
 
 ## Environmental variables
 
