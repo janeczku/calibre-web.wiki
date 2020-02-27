@@ -116,10 +116,10 @@ open the file with a advanced editor like notepad++ and change the line endings 
 
 ### Link Read Status to calibre custom column
 
-In a single user Calibre installation you can use a boolean custom column to keep track of your read and unread books. Calobre-web can do the following. You can link the Calibre status to the read/unread status in Calibre-Web. As mentioned above this only works in a SINGLE USER use-case. If you are having more than one user in Calibre-Web this will cause trouble, because the read/unread status is than used for all users, so if one user ticks a book as read, all users will see this book as read. In a multiuser Calibre-Web use case it's absolutly manatory not to use this feature.\
+In a single user Calibre installation you can use a boolean custom column to keep track of your read and unread books. Calibre-web can do the following. You can link the Calibre status to the read/unread status in Calibre-Web. As mentioned above this only works in a SINGLE USER use-case. If you are having more than one user in Calibre-Web this will cause trouble, because the read/unread status is used for all users, so if one user ticks a book as read, all users will see this book as read. In a multiuser Calibre-Web use case it's absolutly manatory not to use this feature.\
 How to use the feature?
 1. Open Calibre (the Desktop program) and create a boolean custom column name it accordingly (e.g. Read Status)
-2. Calibre will ask you for a restart to apply the change. Afterewards please close Calibre
+2. Calibre will ask you for a restart to apply the change. Afterwards please close Calibre
 3. For safety reasons it's recommended to restart Calibre-Web
 4. Log in to Calibre-Web as admin and go to Admin->UI configuration->View Configuration
 5. The field "Link read/unread status to Calibre column" should now offer a selection of all boolean custom columns of the corresponding Calibre library, select the appropriate entry and save
