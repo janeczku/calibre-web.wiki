@@ -147,3 +147,7 @@ If calibre is started first, it normally blocks access to the metadata.db file a
 ### How to upload Covers in other formats than jpg
 
 Other coverformats than jpg can be uploaded using the "upload from local drive" function on the edit book page. If "pillow" is installed, other file formats like png can be converted to jpg and used as cover.
+
+### How many books are displayed on Random/Discover section
+
+The random books page is generated new upon each call to the page (also valid for the opds feed). The random page has therefore no next page and the number of books displayed there equals to the setting books per page
