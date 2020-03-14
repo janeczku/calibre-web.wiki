@@ -151,3 +151,7 @@ Other coverformats than jpg can be uploaded using the "upload from local drive" 
 ### How many books are displayed on Random/Discover section
 
 The random books page is generated new upon each call to the page (also valid for the opds feed). The random page has therefore no next page and the number of books displayed there equals to the setting books per page
+
+### Which picture formats are supported in the comic reader?
+
+The comic reader supports currently jpg, jpeg, png, gif (but not animated ones) and svg. 
