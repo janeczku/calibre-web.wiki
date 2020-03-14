@@ -42,7 +42,7 @@ Listen 443
     SSLCertificateFile "C:\Apache24\conf\ssl\test.crt"
     SSLCertificateKeyFile "C:\Apache24\conf\ssl\test.key"
 
-    <Location "/calibre-web" >
+    <Location /calibre-web >
         RequestHeader set X-SCRIPT-NAME /calibre-web
         RequestHeader set X-SCHEME https
         ProxyPass http://localhost:8083/
