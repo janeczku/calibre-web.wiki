@@ -20,7 +20,7 @@ All settings of Calibre-Web are stored in the app.db in the root folder of the p
 I have succesfully tested the following OPDS-Reader:
 - Chunky on iOS (mainly for comics)
 - Marvin and Marvin3 on iOS
-- Calibre-companion on Android (Book downloads viewing book details are also supported with this reader even it's not using the standard opds features). Download is only working with anonymous browsing enabled
+- Calibre-Companion on Android (Book downloads viewing book details are also supported with this reader even it's not using the standard opds features). Download is only working with anonymous browsing enabled
 - Kybook 1/2/3 on iOS
 - Megareader on iOS (download seems not to work)
 - moon+ on Android (Cover pictures are only displayed with anonymous browsing enabled, tested with v4.5.7)
@@ -106,15 +106,7 @@ Shelfs can be filled book by book on the corresponding detail page. Books can be
 In a one user use case you can use the guest account for sending ebooks to kindle. Please add in this case a kindle-email to the guest account, afterwards the "send to kindle" button appears for the guest user. If more than one user is accessing the guest account this is not working, as you can only have one kindle-email linked to a user.
 
 
-### Error on Startup: "the STRING opcode argument must be quoted"
-
-If the calibre-web repro is cloned via git and certain git setting are set (line endings conversion), this could cause this error. The cause is that the line endings in the file cps/translations/iso639.pickle are converted to "windows" endings. To solve the problem, please replace the file with the version from:\
-`https://raw.githubusercontent.com/janeczku/calibre-web/master/cps/translations/iso639.pickle\`
-or\
-open the file with a advanced editor like notepad++ and change the line endings to Unix -> only LF.
-
-
-### Link Read Status to calibre custom column
+### Link Read Status to Calibre Custom Column
 
 In a single user Calibre installation you can use a boolean custom column to keep track of your read and unread books. Calibre-web can do the following. You can link the Calibre status to the read/unread status in Calibre-Web. As mentioned above this only works in a SINGLE USER use-case. If you are having more than one user in Calibre-Web this will cause trouble, because the read/unread status is used for all users, so if one user ticks a book as read, all users will see this book as read. In a multiuser Calibre-Web use case it's absolutly manatory not to use this feature.\
 How to use the feature?
@@ -126,16 +118,16 @@ How to use the feature?
 The read/unread status is now identical in Calibre and Calibre-Web
  
 
-### How to handle Multiple calibre-libs
+### How to handle Multiple Calibre Libs
 
-The recommended way for handling mulitple libraries is to start multiple instances of calibre-web. Instead of having several copies of the calibre-web code, command line options can be used for this. First start calibre-web with the normal command:\
+The recommended way for handling multiple libraries is to start multiple instances of calibre-web. Instead of having several copies of the calibre-web code, command line options can be used for this. First start calibre-web with the normal command:\
 `python3 [path to calibre-web]/cps.py`\
 Configure the path to the metadata.db, set the logfile to a new filename (e.g. instance1.log) and change the port to e.g. 8084. Now stop calibre-web rename the newly generated app.db to e.g. instance1.db. Repeat this procedure for every instance you want to run. At the end start all instance with the commandline-parameter -p:
 ```
-nohup python3 [path to calibre-web]cps.py -p /[path to calibre-web]instance1.db
-nohup python3 [path to calibre-web]cps.py -p /[path to calibre-web]instance2.db
+nohup python3 [path to calibre-web]cps.py -p /[path to calibre-web instance1.db]
+nohup python3 [path to calibre-web]cps.py -p /[path to calibre-web instance2.db]
 ...
-nohup python3 [path to calibre-web]cps.py -p /[path to calibre-web]instanceN.db
+nohup python3 [path to calibre-web]cps.py -p /[path to calibre-web instanceN.db]
 ```
 The command nohup puts the command to the background, so all instances can be started at once. Another option would be using several terminal windows. The final solution would be creating different service files for the different instances. All instances will be accessable afterwards with different port adresses like:\
 127.0.0.1:8084 for instance1, 127.0.0.1:8085 for instance2 and so on. This procedure can also be used for windows with the usual adoptions (command console/batch programm instead of terminal, task planer instead of service script).

@@ -2,9 +2,16 @@
 
 Reverse proxy configuration examples for apache, nginx and IIS (on Windows) to use Calibre-Web:
 
+### Login via Header from Upstream Authentication Source
+
+If your reverse proxy has some kind of authentication mechanism, you can configure Calibre-web to log users in based on headers received from the proxy. If using this feature, it's important that only the proxy is exposed to users, because if the Calibre-web instance is at all directly exposed to traffic, then a malicious user will be able to log in as any user that exists via simply setting a header.
+
+In the admin configuration, check the box marked `Allow Reverse Proxy Authentication`, and then fill in the text box that appears with the name of the header that will contain the username. If you pass a username that isn't present in the database, nothing will happen - the user must exist beforehand in order to login.
+
+
 ### nginx
 
-nginx configuration for a local server listening on port 8080, mapping Calibre-Web to /calibre:
+nginx configuration for a local server listening on port 8080, mapping Calibre-Web to `/calibre`:
 
 
 ```
@@ -29,9 +36,9 @@ proxy_redirect http://$host/ https://$host:12345/;
 
 ### Apache 2.4
 
-Apache 2.4 configuration for a local server listening on port 443, mapping Calibre-Web to /calibre-web:
+Apache 2.4 configuration for a local server listening on port 443, mapping Calibre-Web to `/calibre-web`:
 
-The following modules have to be activated: headers, proxy, proxy_http, rewrite.
+The following modules have to be activated: `headers`, `proxy`, `proxy_http`, `rewrite`.
 ```
 Listen 443
 
@@ -77,7 +84,7 @@ Add the server variable:
 ![server variable](images/iis_6.png)
 
 (The local is comming on it's own) with UNDERSCORE and excact Name:
-"HTTP_X-SCRIPT_NAME"
+`HTTP_X-SCRIPT_NAME`
 
 Then add Reverse Proxy Rules:
 
@@ -85,13 +92,13 @@ Then add Reverse Proxy Rules:
 
 ![proxy rules step2](images/iis_8.png)
 
-Add the ip address and port of your calibre-web instance: e.g. http://127.0.0.1:8083
+Add the ip address and port of your calibre-web instance: e.g. `http://127.0.0.1:8083`
 
 Change the rule afterwards:
 
 ![proxy rules step2](images/iis_9.png)
 
-Enter the folder you want to have calibre-web in (/calibre-web instead of ^might also works). End the name without a slash, otherwise a call to /calibre-web would go to nowhere. And Add the servervariable to the request and give it the same name as the folder above with starting slash (/calibre-web in my example, again without trailing slash)
+Enter the folder you want to have calibre-web in (`/calibre-web` instead of `^` might also works). End the name without a slash, otherwise a call to `/calibre-web` would go to nowhere. And Add the server variable to the request and give it the same name as the folder above with starting slash (`/calibre-web` in my example, again **without trailing slash**)
 
 ![proxy rules step2](images/iis_10.png)
 
@@ -106,8 +113,3 @@ My web.config file looks like this:
 
 The crossed out sections aren't needed, they are leftovers from my experiments.
 
-### Login via header from upstream authentication source
-
-If your reverse proxy has some kind of authentication mechanism, you can configure Calibre-web to log users in based on headers received from the proxy. If using this feature, it's important that only the proxy is exposed to users, because if the Calibre-web instance is at all directly exposed to traffic, then a malicious user will be able to log in as any user that exists via simply setting a header.
-
-In the admin configuration, check the box marked `Allow Reverse Proxy Authentication`, and then fill in the text box that appears with the name of the header that will contain the username. If you pass a username that isn't present in the database, nothing will happen - the user must exist beforehand in order to login.
