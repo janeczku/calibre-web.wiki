@@ -14,13 +14,14 @@ LDAP Administrator Username: Please fill in your administrators username, normal
 LDAP Administrator Password: Enter your Adminstrator's password, after submitting the form, the field will be empty as in the create user section\
 LDAP Distinguished Name: Put in your search root, usually something like dc=example,dc=com\
 LDAP User Object Filter: Put in the search term used to find a specific user. Usually something like `(&(objectclass=Person)(userPrincipalName=%s))`. The string has to contain exactly one `%s`, this is replace by Calibre-Web with the username is currently searchs for\
+LDAP Server is OpenLDAP?: If you are using an openLDAP server, or your server is using an openLDAP dialect tick this option
 LDAP Group Object Filter: Field can be empty if you want to add your users manually. Otherwise it should be filled with a search term to query the group to add, usually something like `(&(objectclass=groupofnames)(cn=%s))`. The string has to contain exactly one `%s`, this is replace by Calibre-Web with the groupname\ 
 LDAP Group Name: The group name to search for upon importing users from the LDAP server\
 LDAP Group Members Field: The field in the Response to the Group query, usually something like `member`, or `memberuid`
 
-If you enter a password in the edit user section for your admin account, you can login as fallback if the LDAP server is not reachable (or connection is wrong configured). Otherwise there is no chance to log into Calibre-Web and change  settings. If the ldap server is down no user without fallback password can log into Calibre-Web, user's passwords are not updates/stored in calibre-webs own database. 
+If you enter a password in the edit user section for your admin account, you can login as fallback if the LDAP server is not reachable (or connection is wrong configured). Otherwise there is no chance to log into Calibre-Web and change  settings. If the ldap server is down no user without fallback password can log into Calibre-Web, user's passwords are not updated/stored in Calibre-Web's own database. AS long as the LDAP server is running users with fallback password can only log in via their LDAP password and not with the fallback password. 
 
-Usernames are not case sensitive, so username `user` is same as `uSeR`.
+Usernames are not case sensitive, so username `user` is same as `uSeR`. 
 
 In the admin section it' possible to import users from a certain group from your LDAP server. Upon import, the username and if existing the email are imported. If users having a second email in their account, this email is imported as Kindle Email. For imported users the settings for new users are applied. User rights can be changed after import like for any other user. The import function can be conducted later on again, already imported users are not affected from later imports.
 
@@ -106,6 +107,7 @@ objectClass: top
 objectClass: person
 objectClass: organizationalPerson
 objectClass: inetOrgPerson
+mail: john@doe.org
 uid: john
 cn: John Doe
 sn: Doe
@@ -137,8 +139,8 @@ memberUid: John
 
 Example command for searching after group and user (done similar by Calibre-Web) 
 
-`ldapsearch -H ldap://my-computer.com -D "cn=root,dc=calibre,dc=com" -w <root-passwort> -b 'dc=calibre,dc=com' '(&(objectclass=groupofnames)(cn=cps))' member`\
-`ldapsearch -H ldap://my-computer.com -D "cn=root,dc=calibre,dc=com" -w <root-passwort> -b 'dc=calibre,dc=com' '(uid=john)' *`
+`ldapsearch -H ldap://my-computer.com -D "cn=root,dc=calibreweb,dc=com" -w <root-passwort> -b 'dc=calibreweb,dc=com' '(&(objectclass=groupofnames)(cn=cps))' member`\
+`ldapsearch -H ldap://my-computer.com -D "cn=root,dc=calibreweb,dc=com" -w <root-passwort> -b 'dc=calibreweb,dc=com' '(uid=john)' *`
 
 Corresponding Calibre-Web settings
 
