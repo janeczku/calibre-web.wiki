@@ -1,3 +1,11 @@
+## WARNING
+This feature is fairly new in CalibreWeb and has had limited testing: You will likely run into new issues if you try this out.
+I'd recommend waiting a little bit for this cautionary message do disappear if you aren't comfortable with some rough edges.
+### Known issues:
+https://github.com/janeczku/calibre-web/issues/1276
+* [#1219](../../issues/1219) : Fixed Layout ePubs aren't imported correctly over the Sync protocol.
+* [#1276](../../issues/1276) : Syncing of large libraries may timeout and fail.
+
 ## Setup
 Kobo integration must first be enabled in CalibreWeb by toggling ON the **Enable Kobo sync** checkbox in the **Basic configuration >> Feature Configuration** page.
 
