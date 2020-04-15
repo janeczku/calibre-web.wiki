@@ -1,27 +1,27 @@
 ## WARNING
-This feature is fairly new in CalibreWeb and has had limited testing: You will likely run into new issues if you try this out.
+This feature is fairly new in Calibre-Web and has had limited testing: You will likely run into new issues if you try this out.
 I'd recommend waiting a little bit for this cautionary message do disappear if you aren't comfortable with some rough edges.
 ### Known issues:
 * [#1219](../../issues/1219) : Fixed Layout ePubs aren't imported correctly over the Sync protocol.
 * [#1276](../../issues/1276) : Syncing of large libraries may timeout and fail.
 
 ## Setup
-Kobo integration must first be enabled in CalibreWeb by toggling ON the **Enable Kobo sync** checkbox in the **Basic configuration >> Feature Configuration** page.
+Kobo integration must first be enabled in Calibre-Web by toggling ON the **Enable Kobo sync** checkbox in the **Basic configuration >> Feature Configuration** page.
 
 The **Kobo eReader.conf** file found under the **.kobo** directory on Kobo devices is used to configure which URL the device uses for syncing books. By default, the config file contains the following row:
 
 ``api_endpoint=https://storeapi.kobo.com `` 
 
-Users can generate a URL to sync with CalibreWeb instead by cliking the **Create/View** button under their CalibreWeb profile page.
+Users can generate a URL to sync with Calibre-Web instead by clicking the **Create/View** button under their Calibre-Web profile page.
 
 ### Store purchases
-If you want to maintain access to the official Kobo store on the device, you can set the **Proxy unknown requests to Kobo Store** checkbox. When syncing, we will try to sync against both the official Kobo Store as well as CalibreWeb's library.
+If you want to maintain access to the official Kobo store on the device, you can set the **Proxy unknown requests to Kobo Store** checkbox. When syncing, we will try to sync against both the official Kobo Store as well as Calibre-Web's library.
 
 ## Privacy & Security caution
 The Kobo device sends out a unique and irrevocable (even across password reset) {device_id; user_id} pair during the Sync protocol. If CalibreWeb is exposed over the internet without SSL, then this id pair could theoretically be stolen (if anyone was bothered to...).
 As far as I can tell, a malicious individual wouldn't be able to make account changes or purchases, but would be able to download the list of purchased or borrowed books, collections, reading stats, etc.
 
-### Installing a self signed certificate on Kobo
+### Optional: Installing a self signed certificate on Kobo
 You can install a self-signed certificate on the device by copying a DER encoded certificate with a .cer file extension to the .kobo/certificates directory on the Kobo device.
 For example, to convert an existing certificate to the right format:
 
@@ -30,11 +30,11 @@ For example, to convert an existing certificate to the right format:
 
 ## Feature support:
 ### Book management
-Adding books to Calibre/CalibreWeb will cause them to appear on the device the next time it Syncs with CalibreWeb.
+Adding books to Calibre/Calibre-Web will cause them to appear on the device the next time it Syncs with Calibre-Web.
 
-Deleting a book from Calibre/CalibreWeb **will not** cause it to be removed from the device on the next Sync. In order to trigger deletions from their devices, users must archive books and then sync their devices.
+Deleting a book from Calibre/Calibre-Web **will not** cause it to be removed from the device on the next Sync. In order to trigger deletions from their devices, users must archive books and then sync their devices.
 
 ### Reading state and statistics
-Book progress and reading statistics are synced with and stored in CalibreWeb. At the moment, CalibreWeb will only display whether books have been completed (Read) or not (Unread).
+Book progress and reading statistics are synced with and stored in Calibre-Web. At the moment, Calibre-Web will only display whether books have been completed (Read) or not (Unread).
 
 
