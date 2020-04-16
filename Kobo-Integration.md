@@ -6,6 +6,7 @@ I'd recommend waiting a little bit for this cautionary message do disappear if y
 * [#1276](../../issues/1276) : Syncing of large libraries may timeout and fail.
 
 ## Setup
+As prerequiste you need to install the dependencies listed in optional-requirements.txt in the Kobo integration section. 
 Kobo integration must first be enabled in Calibre-Web by toggling ON the **Enable Kobo sync** checkbox in the **Basic configuration >> Feature Configuration** page.
 
 The **Kobo eReader.conf** file found under the **.kobo** directory on Kobo devices is used to configure which URL the device uses for syncing books. By default, the config file contains the following row:
