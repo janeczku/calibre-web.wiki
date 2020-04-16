@@ -12,6 +12,7 @@ The following screenshot shows the relevant settings.
 
 The Callback routine has to end with `login/github/authorized`.
 After clicking on "Register application" Github will present you the Client ID and Client secret values. 
+If your Callback routine is a non encrypted endpoint, Calibre-Web will deny accepting tokens for this endpoint. You can overwrite the encrpytion check by setting an enviroment variable with the name `OAUTHLIB_INSECURE_TRANSPORT`. This is for obvious reasons ** NOT recommended** for productive systems.
 
 ![Keys](images/OAuth/Github_Keys.png)
 
