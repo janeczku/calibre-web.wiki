@@ -25,6 +25,10 @@ As long as the LDAP server is running, users with fallback password can only log
 
 Usernames are not case sensitive, so username `user` is same as `uSeR`. 
 
+# Login with LDAP to the OPDS feed
+
+With enabling LDAP login this login method will also be used to log into the OPDS feed. The fallback login as desribed above will not work there.
+
 ## Import Users
 
 In the admin section it is possible to import users from a certain group from your LDAP server. Upon import, usernames and, if existing, emails are imported. If users have a second email in their account, this email is imported as Kindle Email. For imported users the settings for new users are applied. User rights can be changed after import like for any other user. The import function can be conducted later on again, already imported users are not affected from later imports.

@@ -6,6 +6,7 @@ The following user languages are available:
 | ---------- |:---------:|
 | Polish | 534 of strings 579 translated |
 | Dutch | 528 of strings 579 translated |
+| Turkish | 391 of strings 579 translated |
 | French | 451 of strings 579 translated |
 | Hungarian | 409 of strings 579 translated |
 | Russian | 528 of strings 579 translated |
