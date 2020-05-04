@@ -12,7 +12,7 @@ The following user languages are available:
 | Russian | 574 of strings 596 translated |
 | Chinese | 498 of strings 596 translated |
 | Finnish | 464 of strings 596 translated |
-| Italian | 574 of strings 596 translated |
+| Italian | 596 of strings 596 translated |
 | Ukrainian | 237 of strings 596 translated |
 | German | 596 of strings 596 translated |
 | Japanese | 326 of strings 596 translated |
