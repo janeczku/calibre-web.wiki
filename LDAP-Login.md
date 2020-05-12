@@ -1,6 +1,6 @@
 ## Installation
 
-LDAP can be used as login provider for Calibre-Web. As prerequiste you need to install the dependencies listed in optional-requirements.txt in the LDAP section. 
+LDAP can be used as login provider for Calibre-Web. Depending on your distro some [packages](https://www.python-ldap.org/en/latest/installing.html) need to be installed.  As further prerequiste you need to install the dependencies listed in optional-requirements.txt in the LDAP section. 
 
 ## Configuration 
 
