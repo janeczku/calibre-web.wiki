@@ -5,7 +5,7 @@ The following user languages are available:
 | Language  | Translations  |
 | ---------- |:---------:|
 | Polish | 527 of strings 596 translated |
-| Dutch | 556 of strings 596 translated |
+| Dutch | 584 of strings 596 translated |
 | Turkish | 386 of strings 596 translated |
 | French | 594 of strings 596 translated |
 | Hungarian | 405 of strings 596 translated |
