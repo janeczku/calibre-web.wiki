@@ -14,7 +14,7 @@ The following user languages are available:
 | Finnish | 462 of strings 596 translated |
 | Italian | 594 of strings 596 translated |
 | Ukrainian | 237 of strings 596 translated |
-| German | 594 of strings 596 translated |
+| German | 596 of strings 596 translated |
 | Japanese | 324 of strings 596 translated |
 | Khmer | 280 of strings 596 translated |
 | Swedish | 527 of strings 596 translated |
