@@ -16,6 +16,7 @@ For configuration of calibre-web as SSL Server go to the Config page in the Admi
 Afterwards the server can only be accessed via SSL. In case of a misconfiguration (wrong/invalid files) both files can be overridden via command line options
 -c [certfile location] -k [keyfile location]
 By using "" as certfile/keyfile locations the server runs as non SSL server again. The correct file path can be entered on the Config page afterwards. After the next restart without command line options the changed file paths are applied.
+Linux Mint ( Ubuntu ):certificate.crt and private.key have to be put in etc/ssl
 
 ### Update Channel
 
