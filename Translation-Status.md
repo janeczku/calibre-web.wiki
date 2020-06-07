@@ -7,7 +7,7 @@ The following user languages are available:
 | Polish | 516 of strings 601 translated |
 | Dutch | 572 of strings 601 translated |
 | Turkish | 376 of strings 601 translated |
-| French | 582 of strings 601 translated |
+| French | 601 of strings 601 translated |
 | Hungarian | 396 of strings 601 translated |
 | Russian | 561 of strings 601 translated |
 | Chinese | 485 of strings 601 translated |
