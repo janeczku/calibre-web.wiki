@@ -8,9 +8,9 @@ Before installing Calibre-Web we have to install several components: python3-pip
 
 2 - We run the following at the terminal:
 
-    - sudo apt install python3-venv python-3-pip
-
     - sudo apt install python3-dev
+
+    - sudo apt install python3-pip
 
     - python3 -m pip install --upgrade setuptools
 
