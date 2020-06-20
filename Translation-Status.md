@@ -10,7 +10,7 @@ The following user languages are available:
 | French | 601 of strings 601 translated |
 | Hungarian | 396 of strings 601 translated |
 | Russian | 561 of strings 601 translated |
-| Chinese | 485 of strings 601 translated |
+| Chinese | 601 of strings 601 translated |
 | Finnish | 452 of strings 601 translated |
 | Italian | 600 of strings 601 translated |
 | Ukrainian | 236 of strings 601 translated |
