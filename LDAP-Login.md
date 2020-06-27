@@ -27,7 +27,7 @@ Usernames are not case sensitive, so username `user` is same as `uSeR`.
 
 # Login with LDAP to the OPDS feed
 
-With enabling LDAP login this login method will also be used to log into the OPDS feed. The fallback login as desribed above will not work there.
+With enabling LDAP login this login method will also be used to log into the OPDS feed. The fallback login as described above will not work there.
 
 ## Import Users
 
