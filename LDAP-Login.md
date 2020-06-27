@@ -20,7 +20,7 @@ After selecting it you have to configure your LDAP connection:
 * **LDAP Group Name**: The group name to search for upon importing users from the LDAP server
 * **LDAP Group Members Field**: The field in the Response to the Group query, usually something like `member`, or `memberuid`
 
-If you enter a password in the edit user section for your admin account, you can login as fallback if the LDAP server is not reachable (or connection is wrongly configured). Otherwise there is no chance to log into Calibre-Web and change settings. **If the LDAP server is down, no user without fallback password can log into Calibre-Web**. User's passwords are not updated/stored in Calibre-Web's own database.
+To get logged in to Calibre-Web via LDAP the **users have to be created or imported in Calibre-Web** (The user account has to be visible in Calibre-Web admin section). If you enter a password in the edit user section for your admin account, you can login as fallback if the LDAP server is not reachable (or connection is wrongly configured). Otherwise there is no chance to log into Calibre-Web and change settings. **If the LDAP server is down, no user without fallback password can log into Calibre-Web**. User's passwords are not updated/stored in Calibre-Web's own database.
 As long as the LDAP server is running, users with fallback password can only login via their LDAP password and not with the fallback password. 
 
 Usernames are not case sensitive, so username `user` is same as `uSeR`. 
