@@ -24,7 +24,7 @@ I have succesfully tested the following OPDS-Reader:
 - Kybook 1/2/3 on iOS
 - Megareader on iOS (download seems not to work)
 - moon+ on Android (Cover pictures are only displayed with anonymous browsing enabled, tested with v4.5.7)
-- ebookdroid on Android (Download is only working with anonymous browsing enabled with v2.6.3, v2.7.05 onwarts seems to solve this issue)
+- ebookdroid on Android (Download is only working with anonymous browsing enabled with v2.6.3)
 - Coolreader on Android (Cover pictures are not supported, tested with v3.2.29-1)
 - FBReader on Android (Cover pictures are only displayed with anonymous browsing enabled, tested with v3.0.8)
 
