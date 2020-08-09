@@ -31,7 +31,8 @@ On linux you can use "/dev/stderr" to log to standard-error or "/dev/stdout" to 
 ### Feature Configuration
 
 Enable public registration:\
-Tick to enable public user registration. Users can then register with the Calibre-Web instance on their on with a valid email adress. In the SMTP Server section valid domains for registrations can be limited.
+Tick to enable public user registration. Users can then register with the Calibre-Web instance on their own with a valid email adress. In the SMTP Server section valid domains for registrations can be limited.
+If the additional setting "Use E-Mail as Username" is set, users can not choose their own username, the e-mail address is taken as username. 
 Prerequisites: The SMTP Server setup has to be completed. 
 
 Enable anonymous browsing:\
