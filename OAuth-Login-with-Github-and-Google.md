@@ -26,4 +26,4 @@ If you log out from Calibre-Web, you will see a little Github account on the log
 
 Your help is needed. If you are using Google as OAuth provider to Calibre-Web, please document the setup procedure here.
 
-The Callbackroutine should be: ...`login/github/authorized`
+The Callbackroutine should be: ...`login/google/authorized`
