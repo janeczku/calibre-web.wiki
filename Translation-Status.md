@@ -4,19 +4,19 @@ The following user languages are available:
 
 | Language  | Translations  |
 | ---------- |:---------:|
-| Polish | 516 of strings 602 translated |
-| Dutch | 572 of strings 602 translated |
-| Turkish | 376 of strings 602 translated |
-| French | 601 of strings 602 translated |
-| Hungarian | 396 of strings 602 translated |
-| Russian | 561 of strings 602 translated |
-| Chinese | 601 of strings 602 translated |
-| Finnish | 452 of strings 602 translated |
-| Italian | 600 of strings 602 translated |
-| Ukrainian | 236 of strings 602 translated |
-| German | 601 of strings 602 translated |
-| Japanese | 315 of strings 602 translated |
-| Khmer | 273 of strings 602 translated |
-| Swedish | 516 of strings 602 translated |
-| Czech | 601 of strings 602 translated |
-| Spanish | 585 of strings 602 translated |
+| Polish | 600 of strings 604 translated |
+| Dutch | 570 of strings 604 translated |
+| Turkish | 376 of strings 604 translated |
+| French | 599 of strings 604 translated |
+| Hungarian | 396 of strings 604 translated |
+| Russian | 560 of strings 604 translated |
+| Chinese | 599 of strings 604 translated |
+| Finnish | 452 of strings 604 translated |
+| Italian | 598 of strings 604 translated |
+| Ukrainian | 236 of strings 604 translated |
+| German | 599 of strings 604 translated |
+| Japanese | 315 of strings 604 translated |
+| Khmer | 273 of strings 604 translated |
+| Swedish | 516 of strings 604 translated |
+| Czech | 599 of strings 604 translated |
+| Spanish | 583 of strings 604 translated |
