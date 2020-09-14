@@ -220,5 +220,5 @@ The integrated eBook viewer is available for pdf, epub, txt and cbr, cbz and cbt
 
 ### Using Goodreads integration
 
-This menu is only showing up if the optional dependencies "goodreads" and "python-Levenshtein" are installed. You need to create an API key with goodreads (www.goodread.com) to use the feature. Currently showing authors informations are supported (view books by author)
+This menu is only showing up if the optional dependencies "goodreads" and "python-Levenshtein" are installed. You need to create an API key with goodreads (www.goodreads.com) to use the feature. Currently showing authors informations are supported (view books by author)
 ![Goodreads](images/goodreads.png)
