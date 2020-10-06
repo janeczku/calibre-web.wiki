@@ -10,7 +10,7 @@ The following user languages are available:
 | French | 599 of strings 605 translated |
 | Hungarian | 396 of strings 605 translated |
 | Russian | 560 of strings 605 translated |
-| Chinese | 599 of strings 605 translated |
+| Chinese | 605 of strings 605 translated |
 | Finnish | 452 of strings 605 translated |
 | Italian | 604 of strings 605 translated |
 | Ukrainian | 236 of strings 605 translated |
@@ -19,4 +19,4 @@ The following user languages are available:
 | Khmer | 273 of strings 605 translated |
 | Swedish | 516 of strings 605 translated |
 | Czech | 599 of strings 605 translated |
-| Spanish | 583 of strings 605 translated |
+| Spanish | 599 of strings 605 translated |
