@@ -4,19 +4,19 @@ The following user languages are available:
 
 | Language  | Translations  |
 | ---------- |:---------:|
-| Polish | 600 of strings 605 translated |
-| Dutch | 570 of strings 605 translated |
-| Turkish | 376 of strings 605 translated |
-| French | 599 of strings 605 translated |
-| Hungarian | 396 of strings 605 translated |
-| Russian | 560 of strings 605 translated |
-| Chinese | 605 of strings 605 translated |
-| Finnish | 452 of strings 605 translated |
-| Italian | 604 of strings 605 translated |
-| Ukrainian | 236 of strings 605 translated |
-| German | 605 of strings 605 translated |
-| Japanese | 315 of strings 605 translated |
-| Khmer | 273 of strings 605 translated |
-| Swedish | 516 of strings 605 translated |
-| Czech | 599 of strings 605 translated |
-| Spanish | 599 of strings 605 translated |
+| Polish | 591 of strings 627 translated |
+| Dutch | 561 of strings 627 translated |
+| Turkish | 368 of strings 627 translated |
+| French | 590 of strings 627 translated |
+| Hungarian | 388 of strings 627 translated |
+| Russian | 552 of strings 627 translated |
+| Chinese | 596 of strings 627 translated |
+| Finnish | 444 of strings 627 translated |
+| Italian | 595 of strings 627 translated |
+| Ukrainian | 233 of strings 627 translated |
+| German | 596 of strings 627 translated |
+| Japanese | 307 of strings 627 translated |
+| Khmer | 269 of strings 627 translated |
+| Swedish | 508 of strings 627 translated |
+| Czech | 590 of strings 627 translated |
+| Spanish | 590 of strings 627 translated |
