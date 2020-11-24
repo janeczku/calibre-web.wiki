@@ -4,7 +4,7 @@ LDAP can be used as login provider for Calibre-Web. Depending on your distro som
 
 ## Configuration 
 
-After a reboot of Calibre-Web you should see Flask_SimpleLDAP in the about section and in the Admin section Basic Configuration, Feature Configuration a new option "Login Type" appears.
+After a reboot of Calibre-Web you should see Flask_SimpleLDAP in the "About" section. In the Admin section -> Basic Configuration -> Feature Configuration a new option "Login Type" appears.
 After selecting it you have to configure your LDAP connection:
 * **LDAP Server Host**: Please insert the same of your LDAP server, or it's IP Address, without starting ldap://
 * **LDAP Server Port**: Please insert your servers port here, usually 389 for unencrypted traffic, and 636 for ssl encrpyted traffic
