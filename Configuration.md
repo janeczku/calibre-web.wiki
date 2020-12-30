@@ -47,8 +47,6 @@ Tick to enable remote login, i.e. a link that allows user to log in via a differ
 ### External binaries
 
 You can choose to use calibre's ebook converter to convert ebooks from one format to another. Please choose the corresponding option. In path to convertertool the path and name of the file ebook-converter (part of calibre) has to be entered. (On Linux usualy /opt/calibre/ebook-convert, for windows it's usually c:\program files\calibre\ebook-convert.exe). Calibre offers a lot of options to modify the behavior of the ebook-converter, the options can be entered in the E-Book converter settings.\
-The Kindlegen converter is *\***DEPRECATED**\** for use with Calibre-Web, will be removed in a later version and is no longer recommended for usage with Calibre-Web.
-Please enter the path and filename in the field "Path to convertertool", if you wan to use it anyway (e.g. /opt/kindlegen). Please make sure that kindlegen has the excecution flag set.
 
 ### Using Google Drive integration
 
