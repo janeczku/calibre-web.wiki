@@ -34,8 +34,3 @@ Users can modify their Calibre-Web experience:
 OPDS Viewer are supported:
 ![Marvin list](images/opds_marvin3_list.png)
 ![Chunky list](images/opds_chunky.png)
-
-## Autostart
-For running calibre-web on boot please refer to the [following issue](https://github.com/janeczku/calibre-web/issues/907)
-
-[Ubuntu](https://github.com/janeczku/calibre-web/issues/907#issuecomment-528128411)
