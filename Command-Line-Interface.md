@@ -10,7 +10,7 @@ Currently supported are several options, which are useful for running multiple i
 `-f` activates the filepicker for the Calibre Database in the unconfigured/inital mode *)\
 `-v` shows the current version info and exits\
 `-i ip-address` limits the listening address of the server to the given ip-address\
-`-s user:password` tbd
+`-s user:password` changes the password of user to password and ends Calibre-Web
 
 Starting Calibre-Web with `-k "" -c ""`, deactivates the ssl-server, it falls back to non-ssl, so you can change the ssl settings. 
 
