@@ -4,20 +4,21 @@ The following user languages are available:
 
 | Language  | Translations  |
 | ---------- |:---------:|
-| Czech | 579 of strings 657 translated |
-| German | 657 of strings 657 translated |
-| Greek | 615 of strings 657 translated |
-| Spanish | 579 of strings 657 translated |
-| Finnish | 437 of strings 657 translated |
-| French | 579 of strings 657 translated |
-| Hungarian | 382 of strings 657 translated |
-| Italian | 657 of strings 657 translated |
-| Japanese | 303 of strings 657 translated |
-| Khmer | 265 of strings 657 translated |
-| Dutch | 587 of strings 657 translated |
-| Polish | 580 of strings 657 translated |
-| Russian | 541 of strings 657 translated |
-| Swedish | 500 of strings 657 translated |
-| Turkish | 363 of strings 657 translated |
-| Ukrainian | 229 of strings 657 translated |
-| Chinese | 615 of strings 657 translated |
+| Czech | 597 of strings 687 translated |
+| German | 676 of strings 687 translated |
+| Greek | 633 of strings 687 translated |
+| Spanish | 597 of strings 687 translated |
+| Finnish | 449 of strings 687 translated |
+| French | 597 of strings 687 translated |
+| Hungarian | 393 of strings 687 translated |
+| Italian | 676 of strings 687 translated |
+| Japanese | 311 of strings 687 translated |
+| Khmer | 275 of strings 687 translated |
+| Dutch | 605 of strings 687 translated |
+| Polish | 598 of strings 687 translated |
+| Portuguese (Brazil) | 676 of strings 687 translated |
+| Russian | 559 of strings 687 translated |
+| Swedish | 518 of strings 687 translated |
+| Turkish | 372 of strings 687 translated |
+| Ukrainian | 239 of strings 687 translated |
+| Chinese (Simplified, China) | 633 of strings 687 translated |
