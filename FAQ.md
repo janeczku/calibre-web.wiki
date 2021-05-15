@@ -141,7 +141,7 @@ The command nohup puts the command to the background, so all instances can be st
 
 If calibre is started first, it normally blocks access to the metadata.db file and it's not possible to start calibre-web afterwards. If Calibre-Web is started first it's possible to access the metadata.db file via calibre later. If Calibre and Calibre-Web are changing book-metadata at the same time this can lead to unpredictable result.
 
-### How to upload Covers in other formats than jpg
+### How to upload Covers in other formats than jpg?
 
 Other coverformats than jpg can be uploaded using the "upload from local drive" function on the edit book page. If "pillow" is installed, other file formats like png can be converted to jpg and used as cover.
 
@@ -151,4 +151,8 @@ The random books page is generated new upon each call to the page (also valid fo
 
 ### Which picture formats are supported in the comic reader?
 
-The comic reader supports currently jpg, jpeg, png, gif (but not animated ones) and svg. 
+The comic reader supports currently jpg, jpeg, png, gif (but not animated ones) and svg.
+
+### Which types of Custom columns are supported?
+
+All types of custom columns are supported except the two "Columns Build from other Columns". From "Long text, like comments..." column only the HTML formatted version is supported.

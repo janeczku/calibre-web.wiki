@@ -4,21 +4,21 @@ The following user languages are available:
 
 | Language  | Translations  |
 | ---------- |:---------:|
-| Czech | 597 of strings 697 translated |
-| German | 676 of strings 697 translated |
-| Greek | 633 of strings 697 translated |
-| Spanish | 597 of strings 697 translated |
-| Finnish | 449 of strings 697 translated |
-| French | 597 of strings 697 translated |
-| Hungarian | 393 of strings 697 translated |
-| Italian | 676 of strings 697 translated |
-| Japanese | 311 of strings 697 translated |
-| Khmer | 275 of strings 697 translated |
-| Dutch | 605 of strings 697 translated |
-| Polish | 598 of strings 697 translated |
-| Portuguese (Brazil) | 676 of strings 697 translated |
-| Russian | 559 of strings 697 translated |
-| Swedish | 518 of strings 697 translated |
-| Turkish | 372 of strings 697 translated |
-| Ukrainian | 239 of strings 697 translated |
-| Chinese (Simplified, China) | 633 of strings 697 translated |
+| Czech | 599 of strings 719 translated |
+| German | 679 of strings 719 translated |
+| Greek | 635 of strings 719 translated |
+| Spanish | 599 of strings 719 translated |
+| Finnish | 451 of strings 719 translated |
+| French | 599 of strings 719 translated |
+| Hungarian | 395 of strings 719 translated |
+| Italian | 706 of strings 719 translated |
+| Japanese | 312 of strings 719 translated |
+| Khmer | 277 of strings 719 translated |
+| Dutch | 607 of strings 719 translated |
+| Polish | 600 of strings 719 translated |
+| Portuguese (Brazil) | 679 of strings 719 translated |
+| Russian | 561 of strings 719 translated |
+| Swedish | 715 of strings 719 translated |
+| Turkish | 373 of strings 719 translated |
+| Ukrainian | 241 of strings 719 translated |
+| Chinese (Simplified, China) | 678 of strings 719 translated |
