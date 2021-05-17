@@ -2,8 +2,8 @@
 This feature is fairly new in Calibre-Web and has had limited testing: You will likely run into new issues if you try this out.
 I'd recommend waiting a little bit for this cautionary message do disappear if you aren't comfortable with some rough edges.
 ### Known issues:
-* [#1219](../../issues/1219) : Fixed Layout ePubs aren't imported correctly over the Sync protocol.
-* [#1276](../../issues/1276) : Syncing of large libraries may timeout and fail.
+* [#1219](../issues/1219) : Fixed Layout ePubs aren't imported correctly over the Sync protocol.
+* [#1276](../issues/1276) : Syncing of large libraries may timeout and fail.
 
 ## Setup
 As prerequiste you need to install the dependencies listed in optional-requirements.txt in the Kobo integration section. 
