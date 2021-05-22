@@ -1,3 +1,32 @@
+## Optional features for installation with pip
+
+Optional features of calibre-web can be installed with pip by excecuting `pip install calibreweb[extraname]`. The "[" and "]" are aprt of the command and shall not be replaced
+
+### gdrive
+Enables gdrive as storage backend for your ebooks
+
+### gmail
+Enables sending emails via a googlemail account without enabling insecure apps 
+
+### goodreads
+Enables displaying of additional author infos on the authors page
+
+### ldap
+Enables login via LDAP server
+
+### oauth
+Enables login via google or github oauth
+
+### metadata
+Enables extracting of metadata from epub, fb2, pdf files, and also extraction of covers from cbr, cbz, cbt files
+
+### comics
+Enables extracting of metadata from cbr, cbz, cbt files
+
+### kobo
+Enables syncing with your kobo reader
+
+## Optional features for installation with manual installation
 Calibre-Web includes two files for required dependencies: `requirements.txt` and `optional-requirements.txt`
 The two files can be edited with a text editor before installing Calibre-Web.
 `requirements.txt` is the file used for the installation of Calibre-Web and includes the components to be installed for the proper basic functioning of the software.
