@@ -60,4 +60,5 @@ If you're having trouble with Kobo sync, there are a few things you can do to he
 
 4. if you're using a reverse proxy (such as nginx), enable access/error logs
   - see nginx documentation for steps on how to do this for your setup
+  - see reverse proxy setup instructions [here](https://github.com/janeczku/calibre-web/wiki/Setup-Reverse-Proxy)
 
