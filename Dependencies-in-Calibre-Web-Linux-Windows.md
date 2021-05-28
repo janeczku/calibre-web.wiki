@@ -1,6 +1,6 @@
 ## Optional features for installation with pip
 
-Optional features of calibre-web can be installed with pip by excecuting `pip install calibreweb[extraname]`. The "[" and "]" are aprt of the command and shall not be replaced
+Optional features of calibre-web can be installed with pip by excecuting `pip install calibreweb[extraname]`. The "[" and "]" are part of the command and shall not be replaced
 
 ### gdrive
 Enables gdrive as storage backend for your ebooks
