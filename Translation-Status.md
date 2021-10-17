@@ -4,21 +4,22 @@ The following user languages are available:
 
 | Language  | Translations  |
 | ---------- |:---------:|
-| Czech | 596 of strings 728 translated |
-| German | 728 of strings 728 translated |
-| Greek | 631 of strings 728 translated |
-| Spanish | 727 of strings 728 translated |
-| Finnish | 447 of strings 728 translated |
-| French | 726 of strings 728 translated |
-| Hungarian | 388 of strings 728 translated |
-| Italian | 714 of strings 728 translated |
-| Japanese | 303 of strings 728 translated |
-| Khmer | 273 of strings 728 translated |
-| Dutch | 714 of strings 728 translated |
-| Polish | 727 of strings 728 translated |
-| Portuguese (Brazil) | 674 of strings 728 translated |
-| Russian | 558 of strings 728 translated |
-| Swedish | 710 of strings 728 translated |
-| Turkish | 367 of strings 728 translated |
-| Ukrainian | 238 of strings 728 translated |
-| Chinese (Simplified, China) | 713 of strings 728 translated |
+| Czech | 599 of strings 733 translated |
+| German | 731 of strings 733 translated |
+| Greek | 634 of strings 733 translated |
+| Spanish | 730 of strings 733 translated |
+| Finnish | 449 of strings 733 translated |
+| French | 729 of strings 733 translated |
+| Hungarian | 390 of strings 733 translated |
+| Italian | 717 of strings 733 translated |
+| Japanese | 304 of strings 733 translated |
+| Khmer | 275 of strings 733 translated |
+| Dutch | 731 of strings 733 translated |
+| Polish | 730 of strings 733 translated |
+| Portuguese (Brazil) | 677 of strings 733 translated |
+| Russian | 561 of strings 733 translated |
+| Swedish | 713 of strings 733 translated |
+| Turkish | 369 of strings 733 translated |
+| Ukrainian | 243 of strings 733 translated |
+| Chinese (Simplified, China) | 731 of strings 733 translated |
+| Chinese (Traditional, Taiwan) | 733 of strings 733 translated |
