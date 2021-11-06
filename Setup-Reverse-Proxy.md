@@ -60,6 +60,17 @@ proxy_buffers 4 256k;
 proxy_busy_buffers_size 256k;
 ```
 
+If you have an Authentication server like Authelia setup, you can skip authentication for kobo sync using the additional NGINX-config below. Make sure the `location /kobo {` matches your situation.
+```
+location /kobo {
+set $upstream_calibreweb $forward_scheme://$server:$port;
+proxy_pass $upstream_calibreweb;
+proxy_buffer_size 128k;
+proxy_buffers 4 256k;
+proxy_busy_buffers_size 256k;
+}
+```
+
 
 **Optional Kobo sync support**
 
