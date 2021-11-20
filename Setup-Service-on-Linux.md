@@ -4,7 +4,7 @@ If you want to get Calibre-Web started automatically after reboot follow this in
 
 Replace the elements in `{}` like User, ExecStart and WorkingDirectory with your username and file- and foldernames.
 
-### Installation from source
+### Service file for installation from source
 
 ```
 [Unit]
@@ -20,7 +20,7 @@ WorkingDirectory={/PATH/OF/CPS.PY without cps.py}
 WantedBy=multi-user.target
 ```
 
-### Installation via pip
+### Service file for installation via pip
 
 Find the location of the calibre-web starterfile `cps`, this should be something like `/home/<user>/.local/bin/cps`. 
 Another option is using `{path to correct pythoninstance} -m cps` as starterfile. The correct python instance depends on how you installed calibre-web (e.g. virtual environment, system interpreter)
