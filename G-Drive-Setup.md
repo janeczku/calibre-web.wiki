@@ -82,14 +82,14 @@ After entering your domain name, download the html file and make it accessible u
 
 The Drive API should now be setup and ready to use, so we need to integrate it into Calibre-Web. This is done as described below:\
 
-1. Open config page (here shown during initial setup, can also be done later)
+1. Open config page (happens automatically during inital config, otherwise open "Edit Calibre Database Configuration" in admin section)
 2. Enter the location that will be used to store the metadata.db file locally, and to temporary store uploaded books and other temporary files for upload ("Location of Calibre database"). The metadata.db file has to exist and should be consitent with the books stored on Google Drive.
 3. Tick Use Google Drive\
 ![Inital config](images/gdrive/inital_config.png)
 
-4. Click the "Submit" button. If done during inital config, please login to Calibre-Web and go to admin section, Basic config. Login should be done to the outside adress of your instance, because you are redirected from Google to this address during authentication process.
+4. Click the "Save" button. 
 
-5. Now select Authenticate Google Drive
+5. Now select Authenticate Google Drive\
 ![Authenticate Google](images/gdrive/authenticate_gdrive.png)
 
 6. This should redirect you to Google. You are warned the app isn't verified and you have to show advanced options and click on the "Go to ... unsafe" button. After allowing it to use your Drive, it redirects you back to the previous config page of your Calibre-Web instance.
@@ -100,13 +100,13 @@ The Drive API should now be setup and ready to use, so we need to integrate it i
 7. Select the folder that is the root of your calibre library on Gdrive ("Google drive Calibre folder")
 ![Select Google Drive folder](images/gdrive/google_return.png)
 
-8. Click the "Submit" button
+8. Click the "Save" button
 9. Google Drive should now be connected and be used to get images and download Epubs. The metadata.db is stored in the calibre library location. Upon Upload of new books the calibre library folder acts as temporary folder before the final upload to Google Drive.
 
 # Google Drive Optional configuration
 If your Calibre-Web is using https, it is possible to add a "watch" to the drive. This will inform us if the metadata.db file is updated from outside and allows us to update our calibre library accordingly.
 Additionally the public adress your server uses (e.g.https://example.com) has to be verified in the Google developer console. After this is done, please wait a few minutes, then
 
-10. Open config page
+10. Open "Edit Calibre Database Configuration" page
 11. Click enable watch of metadata.db
 12. Note that this expires after a week, so you need manually refresh it
