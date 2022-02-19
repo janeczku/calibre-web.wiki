@@ -6,8 +6,7 @@ Python is a very modular programming language, special functionality can be incl
 ### What do I do if I lose my "Admin" password?
 
 If there is more than on admin on your instance, any other admin can generate a new password for your account.
-If the only admin forgot his password: You are in trouble. Currently no password reset function is implemented.
-The only option would be editing the password in the app.db with a sqlite Database editor, or starting from the beginning.
+Please stop your calibre-web instance and start Calibre-Web with the commandline option -s [username]:[newpassword], to set a new password for your admin 
 
 
 ### How to Backup Calibre-Web Settings?
@@ -55,7 +54,7 @@ If you are using some additional systems like a proxy or reverse proxy, they mus
 
 ### Can Calibre-web execute malicious code in an epub? 
 
-If you just organize your epubs with Calibre-web, the content of the epub is not touched, and nothing gets to execution.\
+If you just organize your epubs with Calibre-Web, the content of the epub is not touched, and nothing gets to execution.\
 If you use the included epub-reader, it is a different story:\
 Calibre-web unpacks the epub (which are normal zip files) to a folder on the server which is accessible by the browser. Then Calibre-web sends the reader page to the browser. The browser starts the epub-reader JavaScript file, which itself starts to build up the webpage you see. During that process, the file contents of the epub file are loaded into the browser. The content is just normal html pages, which can include stylesheet files and JavaScript files. So if there is malicious code included the epub, or links to JavaScript code, the browser (if not prevented somehow) will start to interpret it.
 
@@ -88,12 +87,12 @@ fi
 
 ### Login Kobo
 
-Kobo readers having problems using the internal web browser on non-standard ports means with the Calibre-web standard port the magic login link normally doesn't work. As workaround Calibre-web could be accessed via reverse proxy, or using the normal login method.
+Kobo readers having problems using the internal web browser on non-standard ports. This means with the Calibre-web standard port the magic login link normally doesn't work. As workaround Calibre-web could be accessed via reverse proxy, or using the normal login method.
 
 
-### Non ASCII Filenames
+### Non ASCII Filenames on disk
 
-Non ASCII Filenames, including author names (containing korean, chinese, ... characters) are changed to a transliterated representation. This is an exact copy of the behavior of Calibre. 
+Non ASCII Filenames, including author names (containing korean, chinese, ... characters) are changed to a transliterated representation. In newer versions ticking the setting "Convert non-English characters in title and author while saving to disk" will save the books with their original characters   
 
 
 ### Invalid SSL configuration
@@ -107,7 +106,7 @@ Shelfs can be filled book by book on the corresponding detail page. Books can al
 
 ### Send to kindle with guest account
 
-In a one-user use case you can use the guest account for sending ebooks to kindle. In this case please add a kindle-email to the guest account; afterwards the "send to kindle" button appears for the guest user. If more than one user is accessing the guest account this will not working, as you can only have one kindle-email linked to a user.
+In a one-user use case you can use the guest account for sending ebooks to kindle. In this case please add a kindle-email to the guest account; afterwards the "send to kindle" button appears for the guest user. If more than one user is accessing the guest account this will not work, as you can only have one kindle-email linked to a user.
 
 
 ### Link Read Status to Calibre Custom Column
@@ -122,7 +121,7 @@ How to use the feature?
 The read/unread status is now identical in Calibre and Calibre-web
  
 
-### How to handle Multiple Calibre Libs
+### How to handle Multiple Calibre Libraries
 
 The recommended way for handling multiple libraries is to start multiple instances of Calibre-web. Instead of having several copies of the Calibre-web code, command line options can be used for this. First start Calibre-web with the normal command:\
 `python3 [path to calibre-web]/cps.py`\

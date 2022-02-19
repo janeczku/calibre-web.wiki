@@ -2,54 +2,70 @@
 
 Before installing Calibre-Web we have to install component: python3-pip
 
-1 - We open a terminal inside the Calibre-Web directory
+1. We open a terminal inside the Calibre-Web directory
 
-2 - We run the following at the terminal:
+2. We run the following at the terminal:
 
-    - sudo apt install python3-pip
+    - `sudo apt install python3-pip`
 
-3 - We execute the installation of Calibre-Web:
+3. Go to the folder where you want to install calibre-web, e.g. /opt/calibre-web 
 
-    - python3 -m pip install --system --target vendor -r requirements.txt
+4. Install virtual environment and create one for calibre web
 
-4 - We run Calibre-Web:
+    - `python3 -m pip install venv`
 
-    - python3 cps.py
+    - `python3 -m venv venv`
+
+3. Execute the installation of Calibre-Web with newly created virtual python environment:
+
+    - `./venv/bin/python3 -m pip install calibreweb`
+
+4. We run Calibre-Web (using the python from the newly created virtual python environment) with:
+
+    - `./venv/bin/cps` or `./venv/bin/python3 -m cps`
 
 DANGER: Never close the terminal. To start Calibre-Web at startup, please take a look at [How to Start Calibre-Web as Service](https://github.com/janeczku/calibre-web/wiki/Setup-Service-on-Linux#start-calibre-web-as-service-under-linux-with-systemd)
 
-5 - Launch web browser and write http://localhost:8083
+5. Launch web browser and write http://localhost:8083
     Default admin login:\
     Username: admin\
     Password: admin123
 
-6 - Calibre-Web running
+6. Calibre-Web running
 
-Important(if not started as service): If we turn on or reboot Linux Mint we have to open a terminal inside the Calibre-Web directory and run: python3 cps.py 
+Important(if not started as service): If we turn on or reboot Linux Mint we have to open a terminal inside the Calibre-Web directory and run: [folder where calibre web is installed]/venv/bin/python3 cps.py 
 
 ## Installation in Linux Mint 19:
 
 Before installing Calibre-Web we have to install several components: python3-pip, python3-dev, setuptools, wheel.
 
-1 - We open a terminal inside the Calibre-Web directory
+1. We open a terminal inside the Calibre-Web directory
 
-2 - We run the following at the terminal:
+2. We run the following at the terminal:
 
-    - sudo apt install python3-pip
+    - `sudo apt install python3-pip`
 
-    - sudo apt install python3-dev
+    - `sudo apt install python3-dev`
 
-    - python3 -m pip install --upgrade setuptools
+    - `python3 -m pip install --upgrade setuptools`
 
-    - python3 -m pip install wheel
+    - `python3 -m pip install wheel`
 
-3 - We execute the installation of Calibre-Web:
+3. Go to the folder where you want to install calibre-web, e.g. /opt/calibre-web 
 
-    - python3 -m pip install --system --target vendor -r requirements.txt
+4. Install virtual environment and create one for calibre web
 
-4 - We run Calibre-Web:
+    - `python3 -m pip install venv`
 
-    - python3 cps.py
+    - `python3 -m venv venv`
+
+5. Execute the installation of Calibre-Web with newly created virtual python environment:
+
+    - `./venv/bin/python3 -m pip install calibreweb`
+
+6. We run Calibre-Web (using the python from the newly created virtual python environment) with:
+
+    - `./venv/bin/cps` or `./venv/bin/python3 -m cps`
 
 DANGER: Never close the terminal. To start Calibre-Web at startup, please take a look at [How to Start Calibre-Web as Service](https://github.com/janeczku/calibre-web/wiki/Setup-Service-on-Linux#start-calibre-web-as-service-under-linux-with-systemd)
 
@@ -60,7 +76,7 @@ DANGER: Never close the terminal. To start Calibre-Web at startup, please take a
 
 6 - Calibre-Web running
 
-
+Remark: All config files (settings database, logfiles) are stored in /homes/[username]/.calibre-web. Additional config files, such as the config files for gdrive and gmail have to be placed there too. 
 
 
 
