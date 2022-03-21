@@ -22,7 +22,7 @@ Before installing Calibre-Web we have to install component: python3-pip
 
 4. We run Calibre-Web (using the python from the newly created virtual python environment) with:
 
-    - `./venv/bin/cps` or `./venv/bin/python3 -m cps`
+    - `./venv/bin/cps` or `./venv/bin/python3 -m calibreweb`
 
 DANGER: Never close the terminal. To start Calibre-Web at startup, please take a look at [How to Start Calibre-Web as Service](https://github.com/janeczku/calibre-web/wiki/Setup-Service-on-Linux#start-calibre-web-as-service-under-linux-with-systemd)
 
@@ -65,7 +65,7 @@ Before installing Calibre-Web we have to install several components: python3-pip
 
 6. We run Calibre-Web (using the python from the newly created virtual python environment) with:
 
-    - `./venv/bin/cps` or `./venv/bin/python3 -m cps`
+    - `./venv/bin/cps` or `./venv/bin/python3 -m calibreweb`
 
 DANGER: Never close the terminal. To start Calibre-Web at startup, please take a look at [How to Start Calibre-Web as Service](https://github.com/janeczku/calibre-web/wiki/Setup-Service-on-Linux#start-calibre-web-as-service-under-linux-with-systemd)
 
