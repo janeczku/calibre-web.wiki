@@ -6,6 +6,11 @@ Some hosting platforms provide specific documentation about Calibre Web installa
 
 [Install Calibre-Web from Marketplace](https://www.alwaysdata.com/en/marketplace/calibre-web/)
 
+## Cloudron
+[Cloudron](https://www.cloudron.io/) is a solution for self-hosting apps on a cloud server with one-click installs.
+
+[Install Calibre-Web from Cloudron Store](https://www.cloudron.io/store/index.html)
+
 ## Yunohost
 
 [Yunohost](https://yunohost.org/en/whatsyunohost) is an operating system for self-hosting of applications on many kinds of hardware.
