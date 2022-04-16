@@ -8,7 +8,7 @@ Ensure you add Python to the environmental variables
 Check if python is reachable via CMD\
 ![Check python](images/check_python.png)
 
-Create a folder called "Calibre-Web", or name it whatever you like and extract the "Calibre-web" files into the folder
+Create a folder called "Calibre-Web", or name it whatever you like and extract the "Calibre-Web" files into the folder
 
 Change the directory to "C:\Calibre-Web" and run the below command to install the requirements
 

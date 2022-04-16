@@ -1,12 +1,12 @@
 #### Manual installation
 
-If you want to manually install calibre-web ("from source"), follow the procedure below. For Windows pip and venv come with the basic installation. On Windows the python binary can be found after installing the virtual environment under .\venv\script\python3.exe  
+If you want to manually install Calibre-Web ("from source"), follow the procedure below. For Windows pip and venv come with the basic installation. On Windows the python binary can be found after installing the virtual environment under .\venv\script\python3.exe  
 
 1. Make sure you have installed pip and also venv for your python version. If missing, install it by the package manager of your distribution (e.g. apt for debian like distributions)
 
     - `sudo apt install python3-pip python3-venv`
 
-2. Go to the folder where you want to install calibre-web, e.g. /opt/calibre-web 
+2. Go to the folder where you want to install Calibre-Web, e.g. /opt/calibre-web 
 
 3. Create virtual environment for calibre web in folder venv
 
@@ -14,7 +14,7 @@ If you want to manually install calibre-web ("from source"), follow the procedur
 
 4. Install dependencies by running `./venv/bin/python3 -m pip install -r requirements.txt`
 
-5. Download and extract calibre-web into the current folder (in this example /opt/calibre-web)
+5. Download and extract Calibre-Web into the current folder (in this example /opt/calibre-web)
 
 6. Execute the command: `./venv/bin/python3 cps.py` (or `nohup ./venv/python3 cps.py` - recommended if you want to exit the terminal window)
 

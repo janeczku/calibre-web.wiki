@@ -22,8 +22,8 @@ WantedBy=multi-user.target
 
 ### Service file for installation via pip
 
-Find the location of the calibre-web starterfile `cps`, this should be something like `/home/<user>/.local/bin/cps`. 
-Another option is using `{path to correct pythoninstance} -m cps` as starterfile. The correct python instance depends on how you installed calibre-web (e.g. virtual environment, system interpreter)
+Find the location of the Calibre-Web starterfile `cps`, this should be something like `/home/<user>/.local/bin/cps`. 
+Another option is using `{path to correct pythoninstance} -m cps` as starterfile. The correct python instance depends on how you installed Calibre-Web (e.g. virtual environment, system interpreter)
 
 ```
 [Unit]

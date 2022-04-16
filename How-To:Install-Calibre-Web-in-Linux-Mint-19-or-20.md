@@ -10,11 +10,11 @@ Before installing Calibre-Web we have to install component: python3-pip
 
 3. Go to the folder where you want to install calibre-web, e.g. /opt/calibre-web 
 
-4. Install virtual environment and create one for calibre web
+4. Install virtual environment and create one for calibre web (module virtualenv will also work as alternative to venv module)
 
-    - `python3 -m pip install virtualenv`
+    - `python3 -m pip install venv`
 
-    - `python3 -m virtualenv venv`
+    - `python3 -m venv venv`
 
 5. Execute the installation of Calibre-Web with newly created virtual python environment:
 
@@ -53,11 +53,11 @@ Before installing Calibre-Web we have to install several components: python3-pip
 
 3. Go to the folder where you want to install calibre-web, e.g. /opt/calibre-web 
 
-4. Install virtual environment and create one for calibre web
+4. Install virtual environment and create one for calibre web (module virtualenv will also work as alternative to venv module)
 
-    - `python3 -m pip install virtualenv`
+    - `python3 -m pip install venv`
 
-    - `python3 -m virtualenv venv`
+    - `python3 -m venv venv`
 
 5. Execute the installation of Calibre-Web with newly created virtual python environment:
 

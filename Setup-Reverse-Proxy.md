@@ -4,7 +4,7 @@ Reverse proxy configuration examples for apache, nginx and IIS (on Windows) to u
 
 ### Login via Header from Upstream Authentication Source
 
-If your reverse proxy has some kind of authentication mechanism, you can configure Calibre-web to log users in based on headers received from the proxy. If using this feature, it's important that only the proxy is exposed to users, because if the Calibre-web instance is at all directly exposed to traffic, then a malicious user will be able to log in as any user that exists via simply setting a header.
+If your reverse proxy has some kind of authentication mechanism, you can configure Calibre-Web to log users in based on headers received from the proxy. If using this feature, it's important that only the proxy is exposed to users, because if the Calibre-Web instance is at all directly exposed to traffic, then a malicious user will be able to log in as any user that exists via simply setting a header.
 
 In the admin configuration, check the box marked `Allow Reverse Proxy Authentication`, and then fill in the text box that appears with the name of the header that will contain the username. If you pass a username that isn't present in the database, nothing will happen - the user must exist beforehand in order to login.
 
@@ -53,7 +53,7 @@ proxy_redirect http://$host/ https://$host:12345/;
 
 Credits to @norangebit see issue [1891](https://github.com/janeczku/calibre-web/issues/1891)
 
-In Nginx Proxy Manager create a new proxy host for calibre-web.
+In Nginx Proxy Manager create a new proxy host for Calibre-Web.
 You can enable force SSL, HSTS and Block Common Exploits without any problems.
 Go to advanced tab and enter the following parameters:
 ```
@@ -76,7 +76,7 @@ proxy_busy_buffers_size 256k;
 
 **Optional Kobo sync support**
 
-Calibre-web
+Calibre-Web
 1. Go to admin setting in and enable Kobo sync.
 2. Set Server External Port to 80.
 3. If the port is set to 443, it is not possible to fetch covers.
@@ -145,13 +145,13 @@ Then add Reverse Proxy Rules:
 
 ![proxy rules step2](images/iis_8.png)
 
-Add the ip address and port of your calibre-web instance: e.g. `http://127.0.0.1:8083`
+Add the ip address and port of your Calibre-Web instance: e.g. `http://127.0.0.1:8083`
 
 Change the rule afterwards:
 
 ![proxy rules step2](images/iis_9.png)
 
-Enter the folder you want to have calibre-web in (`/calibre-web` instead of `^` might also works). End the name without a slash, otherwise a call to `/calibre-web` would go to nowhere. And Add the server variable to the request and give it the same name as the folder above with starting slash (`/calibre-web` in my example, again **without trailing slash**)
+Enter the folder you want to have Calibre-Web in (`/calibre-web` instead of `^` might also works). End the name without a slash, otherwise a call to `/calibre-web` would go to nowhere. And Add the server variable to the request and give it the same name as the folder above with starting slash (`/calibre-web` in my example, again **without trailing slash**)
 
 ![proxy rules step2](images/iis_10.png)
 
@@ -243,7 +243,7 @@ Setting up is as easy as:
 
 ### Traefik 2.6.0 Example (Kobo Sync Fix Enabled)
  
-The following example presumes that you are using the linuxserver calibre-web image for your container and that you have setup traefik 2.6.0 correctly to automatically redirect http to https requests on the websecure entry point (sometimes setup as https entrypoint)
+The following example presumes that you are using the linuxserver Calibre-Web image for your container and that you have setup traefik 2.6.0 correctly to automatically redirect http to https requests on the websecure entry point (sometimes setup as https entrypoint)
 ```yaml
   calibre-web:
     image: linuxserver/calibre-web
