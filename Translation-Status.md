@@ -4,23 +4,23 @@ The following user languages are available:
 
 | Language  | Translations  |
 | ---------- |:---------:|
-| Czech | 598 of strings 745 translated |
-| German | 745 of strings 745 translated |
-| Greek | 633 of strings 745 translated |
-| Spanish | 729 of strings 745 translated |
-| Finnish | 448 of strings 745 translated |
-| French | 745 of strings 745 translated |
-| Hungarian | 389 of strings 745 translated |
-| Italian | 732 of strings 745 translated |
-| Japanese | 304 of strings 745 translated |
-| Khmer | 273 of strings 745 translated |
-| Korean | 744 of strings 745 translated |
-| Dutch | 730 of strings 745 translated |
-| Polish | 729 of strings 745 translated |
-| Portuguese (Brazil) | 676 of strings 745 translated |
-| Russian | 560 of strings 745 translated |
-| Swedish | 712 of strings 745 translated |
-| Turkish | 369 of strings 745 translated |
-| Ukrainian | 241 of strings 745 translated |
-| Chinese (Simplified, China) | 741 of strings 745 translated |
-| Chinese (Traditional, Taiwan) | 732 of strings 745 translated |
+| Czech | 596 of strings 751 translated |
+| German | 742 of strings 751 translated |
+| Greek | 630 of strings 751 translated |
+| Spanish | 726 of strings 751 translated |
+| Finnish | 446 of strings 751 translated |
+| French | 742 of strings 751 translated |
+| Hungarian | 388 of strings 751 translated |
+| Italian | 729 of strings 751 translated |
+| Japanese | 303 of strings 751 translated |
+| Khmer | 273 of strings 751 translated |
+| Korean | 741 of strings 751 translated |
+| Dutch | 727 of strings 751 translated |
+| Polish | 726 of strings 751 translated |
+| Portuguese (Brazil) | 673 of strings 751 translated |
+| Russian | 558 of strings 751 translated |
+| Swedish | 709 of strings 751 translated |
+| Turkish | 366 of strings 751 translated |
+| Ukrainian | 240 of strings 751 translated |
+| Chinese (Simplified, China) | 751 of strings 751 translated |
+| Chinese (Traditional, Taiwan) | 729 of strings 751 translated |
