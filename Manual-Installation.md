@@ -9,7 +9,7 @@ If you want to manually install Calibre-Web (“from source”), follow the proc
 2. Go to the folder where you want to install Calibre-Web, e.g., /opt/calibre-web 
 
 3. Create virtual environment for calibre web in folder venv
-
+    - `cd /opt && git clone https://github.com/janeczku/calibre-web && cd calibre-web`
     - `python3 -m venv venv`
 
 4. Install dependencies by running `./venv/bin/python3 -m pip install -r requirements.txt`
