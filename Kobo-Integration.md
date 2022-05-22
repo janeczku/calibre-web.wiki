@@ -8,20 +8,22 @@ I'd recommend waiting a little bit for this cautionary message do disappear if y
 ## Setup
 As a prerequiste you need to install the dependencies listed in optional-requirements.txt under the Kobo integration section. 
 
-A simple way to do this is to move them to a ``kobo-requirements.txt`` file, then run the following for a pip install
+A simple way to do this is to move them to a `kobo-requirements.txt` file, then run the following for a pip install
 
-``./venv/bin/python3 -m pip install -r kobo-requirements.txt``
+`./venv/bin/python3 -m pip install -r kobo-requirements.txt`
 
 Kobo integration must first be enabled in Calibre-Web by toggling ON the **Enable Kobo sync** checkbox in the **Basic configuration >> Feature Configuration** page. 
-If you are accessing your Calibre-Web instance from your Kobo via some sort of portforwarding mechanism (e.g. your router maps port X to machine Y on port Z), please change the **External Port** setting to port X in this example (the external port). This necessary due to a bug in HTTP-requests the Kobo reader creates and can't be avoided.
+If you are accessing your Calibre-Web instance from your Kobo via some sort of portforwarding mechanism (e.g. your router maps port X to machine Y on port Z), please change the **External Port** setting to port X in this example (the external port). This necessary due to a bug in HTTP-requests the Kobo reader creates, and can't be avoided.
 
 The **Kobo eReader.conf** file found under the **.kobo/Kobo** directory on Kobo devices is used to configure which URL the device uses for syncing books. By default, the config file contains the following row:
 
-``api_endpoint=https://storeapi.kobo.com `` 
+`api_endpoint=https://storeapi.kobo.com ` 
 
 Users can generate a URL to sync with Calibre-Web instead by clicking the **Create/View** button under their Calibre-Web profile page.
 
-_Note: there is a checkbox for setting the sync to only use a specific shelf, it is unclear how this works._
+### Sync only selected Shelfs to Kobo
+There is a checkbox for setting the sync to only use specific shelf. If this is ticked new options are showing up on a per-user basis in the Edit Shelf section. For each shelf you can select if the books in it are synced to Kobo reader or not. 
+If the checkbox is not ticked all books are synced to kobo reader. Caution: Syncing all books to kobo reader and then activating this checkbox will archive all books which are not part of a synced shelf after the next sync with your kobo reader. 
 
 ### Store purchases
 If you want to maintain access to the official Kobo store on the device, you can set the **Proxy unknown requests to Kobo Store** checkbox. When syncing, we will try to sync against both the official Kobo Store as well as Calibre-Web's library.
@@ -34,7 +36,7 @@ As far as I can tell, a malicious individual wouldn't be able to make account ch
 You can install a self-signed certificate on the device by copying a DER encoded certificate with a .cer file extension to the .kobo/certificates directory on the Kobo device.
 For example, to convert an existing certificate to the right format:
 
-```openssl x509 -in self-signed-cert.crt -outform DER -out /media/KOBOeReader/.kobo/certificates/calibre_web.cer```
+`openssl x509 -in self-signed-cert.crt -outform DER -out /media/KOBOeReader/.kobo/certificates/calibre_web.cer`
 
 
 ## Feature support:
@@ -69,3 +71,22 @@ If you're having trouble with Kobo sync, there are a few things you can do to he
   - see nginx documentation for steps on how to do this for your setup
   - see reverse proxy setup instructions [here](https://github.com/janeczku/calibre-web/wiki/Setup-Reverse-Proxy)
 
+## Checking Kobo sync content
+
+If you have trouble downloading books, please check the output of the kobo sync by entering the following address in your browser:
+[server-ip and port]/kobo/[kobo_token]/v1/library/sync
+You shuld get some stuctured text output where you can check the metadata of the books and also the download links generated.
+
+In the Calibre-Web log the output should be something like the fowllowinng:
+[2022-03-24 18:25:57,201]  INFO {cps.kobo:140} Kobo library sync request received.
+[2022-03-24 18:25:57,201] DEBUG {cps.kobo:141} SyncToken: 0001-01-01 00:00:00,0001-01-01 00:00:00,0001-01-01 00:00:00,0001-01-01 00:00:00,0001-01-01 00:00:00,
+[2022-03-24 18:25:57,201] DEBUG {cps.kobo:143} Kobo: Received unproxied request, changed request port to external server port
+[2022-03-24 18:25:57,300] DEBUG {cps.kobo:215} Books to Sync: 4
+[2022-03-24 18:25:57,492] DEBUG {cps.kobo:280} Remaining books to Sync: 0
+
+
+It's also a good idea to activate the access log in your Calibre-Web instance to check how far the sync process is comming before an error occours.
+
+## Additonal hints
+
+The HTTP header using the kobo sync is quite large. With some reverse proxys in between the header can be to lagrge to sync. In this case please increase the allowed max. header size in your proxy config.
