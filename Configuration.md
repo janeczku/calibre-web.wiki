@@ -5,7 +5,7 @@ The configuration can be changed as admin in the admin panel under "Basic Config
 ## Database Configuration:
 
 **Location of Calibre database:**\
-The location of a valid metadata.db file as created by the Calibre program. The File has to be on a mounted drive of the server running Calibre-Web (for setup with Google Drive please take a look in the corresponding chapter). You only enter the path, no special care has to be taken about spaces or Non-ASCII characters. The must not be included in apostrophes. "/" or "\" work as separators. The name metadata.db is not allowed as part of the path.
+The location of a valid metadata.db file as created by the Calibre program. The File has to be on a mounted drive of the server running Calibre-Web (for setup with Google Drive please take a look in the corresponding chapter). You only enter the path, no special care has to be taken about spaces or Non-ASCII characters. The must not be included in apostrophes. "/" or "\\" work as separators. The name metadata.db is not allowed as part of the path.
 The icon at the end of the input field can be used to conveniently select the desired file location. 
 Example: /folder with space
 
