@@ -85,7 +85,7 @@ Calibre-Web
 
 Kobo
 
-Open .kobo/Kobo eReader.conf file in a text editor end edit your api endpoint. Make sure you use HTTPS and not HTTP.
+Open **.kobo/Kobo/Kobo eReader.conf** file in a text editor end edit your api endpoint. Make sure you use HTTPS and not HTTP.
 This is an example of a correct line: `api_endpoint=https://books.<domain>/kobo/<token>`
 
 ### Apache 2.4
