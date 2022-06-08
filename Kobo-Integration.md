@@ -85,7 +85,7 @@ In the Calibre-Web log the output should be something like the fowllowinng:
 [2022-03-24 18:25:57,492] DEBUG {cps.kobo:280} Remaining books to Sync: 0
 
 
-It's also a good idea to activate the access log in your Calibre-Web instance to check how far the sync process is comming before an error occours.
+It's also a good idea to activate the access log in your Calibre-Web instance to check how far the sync process is getting until the error occours.
 
 ## Additonal hints
 
