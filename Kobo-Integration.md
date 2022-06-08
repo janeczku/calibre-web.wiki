@@ -85,8 +85,8 @@ In the Calibre-Web log the output should be something like the fowllowinng:
 [2022-03-24 18:25:57,492] DEBUG {cps.kobo:280} Remaining books to Sync: 0
 
 
-It's also a good idea to activate the access log in your Calibre-Web instance to check how far the sync process is getting until the error occours.
+It's also a good idea to activate the access log in your Calibre-Web instance to check how far the sync process is getting until the error occurs.
 
 ## Additonal hints
 
-The HTTP header using the kobo sync is quite large. With some reverse proxys in between the header can be to lagrge to sync. In this case please increase the allowed max. header size in your proxy config.
+The HTTP header using the kobo sync is quite large. With some reverse proxys in between the header can be to large to sync. In this case please increase the allowed max. header size in your proxy config.
