@@ -17,9 +17,10 @@ If you are accessing your Calibre-Web instance from your Kobo via some sort of p
 
 The **Kobo eReader.conf** file found under the **.kobo/Kobo** directory on Kobo devices is used to configure which URL the device uses for syncing books. By default, the config file contains the following row:
 
-`api_endpoint=https://storeapi.kobo.com ` 
+`api_endpoint=https://storeapi.kobo.com`
 
-If the row does not exist it must be created under the `[OneStoreServices]` group
+If the row does not exist it must be created under the `[OneStoreServices]` group.
+
 Users can generate a URL to sync with Calibre-Web instead by clicking the **Create/View** button under their Calibre-Web profile page.
 
 ### Sync only selected Shelfs to Kobo
