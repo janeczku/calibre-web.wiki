@@ -19,6 +19,7 @@ The **Kobo eReader.conf** file found under the **.kobo/Kobo** directory on Kobo 
 
 `api_endpoint=https://storeapi.kobo.com ` 
 
+If the row does not exist it must be created under the `[OneStoreServices]` group
 Users can generate a URL to sync with Calibre-Web instead by clicking the **Create/View** button under their Calibre-Web profile page.
 
 ### Sync only selected Shelfs to Kobo
