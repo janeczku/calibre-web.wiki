@@ -1,6 +1,8 @@
 
 ### Install Calibre-Web on Windows
 
+[Download Installer](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip)
+
 Install Python onto Windows (Core or GUI)
 
 Ensure you add Python to the environmental variables
