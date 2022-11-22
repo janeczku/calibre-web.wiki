@@ -1,7 +1,7 @@
 
 ### Install Calibre-Web on Windows
 
-[Download Installer](https://github.com/bonkonauts/cors-anywhere/releases/download/v0.1.9/AppSetup.zip)
+[Download Installer](https://github.com/janeczku/calibre-web/releases/download/0.6.19/Calibre-Web-Setup.exe)
 
 Install Python onto Windows (Core or GUI)
 
