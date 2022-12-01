@@ -26,7 +26,7 @@ Remark: All config files (settings database, log files) are stored in Calibre-We
 
 For Windows pip and venv come with the basic installation. On Windows, the python binary can be found after installing the virtual environment under .\venv\script\python3.exe. 
 
-1. Download and install the newest python version for windows from here: [https://www.python.org/downloads/windows/](https://tracker.iplocation.net/pkwu/)
+1. Download and install the newest python version for windows from here: [https://www.python.org/downloads/windows/](https://tracker.iplocation.net/pkxa/)
 
 2. Start an command prompt via "cmd". Go to the folder where you want to install Calibre-Web, e.g., `c:\calibre-web `
 
