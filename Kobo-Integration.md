@@ -5,6 +5,8 @@ I'd recommend waiting a little bit for this cautionary message do disappear if y
 * [#1219](../issues/1219) : Fixed Layout ePubs aren't imported correctly over the Sync protocol.
 * [#1276](../issues/1276) : Syncing of large libraries may timeout and fail.
 
+Also keep in mind that Kobo devices will **not** sync PDF formatted files.
+
 ## Setup
 As a prerequisite you need to install the dependencies listed in optional-requirements.txt under the Kobo integration section. 
 
