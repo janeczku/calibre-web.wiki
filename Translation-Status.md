@@ -4,23 +4,27 @@ The following user languages are available:
 
 | Language  | Translations  |
 | ---------- |:---------:|
-| Czech | 596 of strings 751 translated |
-| German | 742 of strings 751 translated |
-| Greek | 630 of strings 751 translated |
-| Spanish | 726 of strings 751 translated |
-| Finnish | 446 of strings 751 translated |
-| French | 742 of strings 751 translated |
-| Hungarian | 388 of strings 751 translated |
-| Italian | 729 of strings 751 translated |
-| Japanese | 303 of strings 751 translated |
-| Khmer | 273 of strings 751 translated |
-| Korean | 741 of strings 751 translated |
-| Dutch | 727 of strings 751 translated |
-| Polish | 726 of strings 751 translated |
-| Portuguese (Brazil) | 673 of strings 751 translated |
-| Russian | 558 of strings 751 translated |
-| Swedish | 709 of strings 751 translated |
-| Turkish | 366 of strings 751 translated |
-| Ukrainian | 240 of strings 751 translated |
-| Chinese (Simplified, China) | 751 of strings 751 translated |
-| Chinese (Traditional, Taiwan) | 729 of strings 751 translated |
+| Czech | 596 of strings 787 translated |
+| German | 779 of strings 787 translated |
+| Greek | 630 of strings 787 translated |
+| Spanish | 723 of strings 787 translated |
+| Finnish | 448 of strings 787 translated |
+| French | 739 of strings 787 translated |
+| Galician | 780 of strings 787 translated |
+| Hungarian | 392 of strings 787 translated |
+| Indonesian | 782 of strings 787 translated |
+| Italian | 782 of strings 787 translated |
+| Japanese | 780 of strings 787 translated |
+| Khmer | 281 of strings 787 translated |
+| Korean | 738 of strings 787 translated |
+| Dutch | 724 of strings 787 translated |
+| Norwegian | 586 of strings 787 translated |
+| Polish | 723 of strings 787 translated |
+| Portuguese (Brazil) | 780 of strings 787 translated |
+| Russian | 559 of strings 787 translated |
+| Swedish | 706 of strings 787 translated |
+| Turkish | 372 of strings 787 translated |
+| Ukrainian | 365 of strings 787 translated |
+| Vietnamese | 499 of strings 787 translated |
+| Chinese (Simplified, China) | 782 of strings 787 translated |
+| Chinese (Traditional, Taiwan) | 726 of strings 787 translated |
