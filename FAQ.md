@@ -99,9 +99,9 @@ Non ASCII Filenames, including author names (containing korean, chinese, ... cha
 
 In case you entered invalid key files for accessing Calibre-Web through https, the ssl configuration can be overridden using the commandline arguments "-c" and "-k". The file locations can than be corrected in the web-UI.
 
-### Arrange and fill Shelfs 
+### Arrange and fill Shelves 
 
-Shelfs can be filled book by book on the corresponding detail page. Books can also be mass added from the result of an advanced search. The third option for adding many books at one time to a shelf is using a script like the [cps-mass-adder script](https://github.com/OzzieIsaacs/cps-shelf-adder). The order of books in a shelf can be rearranged on the shelf edit page via drag 'n drop. 
+Shelves can be filled book by book on the corresponding detail page. Books can also be mass added from the result of an advanced search. The third option for adding many books at one time to a shelf is using a script like the [cps-mass-adder script](https://github.com/OzzieIsaacs/cps-shelf-adder). The order of books in a shelf can be rearranged on the shelf edit page via drag 'n drop. 
 
 
 ### Send to kindle with guest account
