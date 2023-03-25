@@ -16,7 +16,7 @@ All settings of Calibre-Web are stored in the app.db in the root folder of the p
 
 ### Which OPDS-Readers work with Calibre-Web?
 
-I have successfully tested the following OPDS-Reader:
+I have successfully tested the following OPDS-Readers:
 - Chunky on iOS (mainly for comics)
 - Marvin and Marvin3 on iOS
 - Calibre-Companion on Android (Book downloads viewing book details are also supported with this reader even it's not using the standard opds features). Download is only working with anonymous browsing enabled
