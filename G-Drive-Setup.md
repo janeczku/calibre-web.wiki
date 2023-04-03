@@ -61,20 +61,16 @@ The address has to be public, localhost, http://internalServername or similar wo
 
 12. Download json file and place it in `~/.calibre-web` directory, with the name `client_secrets.json`. For manual installation place the file with the same name into the `calibre-web` directory.
 
-13. Final step is the verification of your domain. 
-
-![Download credentials](images/gdrive/domain_verification_start.png)
- 
-14. First you need to add your domain (this is the address, if you want to access your server from the internet) to the **google search console** (https://search.google.com/search-console):
+13. Final step is the verification of your domain. First you need to add your domain (this is the address, if you want to access your server from the internet) to the **google search console** (https://search.google.com/search-console):
 
 ![Domain verification](images/gdrive/verify_domain.png)
 
-15. Please follow the steps there for verifying the domain address 
+14. Please follow the steps there for verifying the domain address 
 
 The one one the right is the easiest for self hosted domains. 
 After entering your domain name, download the html file and make it accessible under the address http[s]://[your-domain-name]/[filename] 
 
-16. Afterwards you can enter your domain to the screen from step 14 and activate your domain 
+15. Afterwards you can enter your domain to the screen from step 14 and activate your domain 
 
 ![Domain verification](images/gdrive/domain_verified.png)
 
