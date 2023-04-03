@@ -61,11 +61,11 @@ The address has to be public, localhost, http://internalServername or similar wo
 
 12. Download json file and place it in `~/.calibre-web` directory, with the name `client_secrets.json`. For manual installation place the file with the same name into the `calibre-web` directory.
 
-13. Final step is the verification of your domain. This is meanwhile done in google's search consoloe (https://search.google.com/search-console). The following screenshots are only showing the general procedure, but not the exact screen layouts
+13. Final step is the verification of your domain. 
 
 ![Download credentials](images/gdrive/domain_verification_start.png)
  
-14. First you need to add your domain (this is the address, if you want to access your server from the internet) to the **google search console**:
+14. First you need to add your domain (this is the address, if you want to access your server from the internet) to the **google search console** (https://search.google.com/search-console):
 
 ![Domain verification](images/gdrive/verify_domain.png)
 
