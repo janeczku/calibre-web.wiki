@@ -4,27 +4,27 @@ The following user languages are available:
 
 | Language  | Translations  |
 | ---------- |:---------:|
-| Czech | 596 of strings 787 translated |
-| German | 787 of strings 787 translated |
-| Greek | 630 of strings 787 translated |
-| Spanish | 723 of strings 787 translated |
-| Finnish | 448 of strings 787 translated |
-| French | 739 of strings 787 translated |
-| Galician | 780 of strings 787 translated |
-| Hungarian | 392 of strings 787 translated |
-| Indonesian | 782 of strings 787 translated |
-| Italian | 787 of strings 787 translated |
-| Japanese | 780 of strings 787 translated |
-| Khmer | 281 of strings 787 translated |
-| Korean | 738 of strings 787 translated |
-| Dutch | 724 of strings 787 translated |
-| Norwegian | 586 of strings 787 translated |
-| Polish | 723 of strings 787 translated |
-| Portuguese (Brazil) | 780 of strings 787 translated |
-| Russian | 559 of strings 787 translated |
-| Swedish | 706 of strings 787 translated |
-| Turkish | 372 of strings 787 translated |
-| Ukrainian | 365 of strings 787 translated |
-| Vietnamese | 499 of strings 787 translated |
-| Chinese (Simplified, China) | 787 of strings 787 translated |
-| Chinese (Traditional, Taiwan) | 726 of strings 787 translated |
+| Czech | 602 of strings 809 translated |
+| German | 809 of strings 809 translated |
+| Greek | 636 of strings 809 translated |
+| Spanish | 727 of strings 809 translated |
+| Finnish | 455 of strings 809 translated |
+| French | 743 of strings 809 translated |
+| Galician | 784 of strings 809 translated |
+| Hungarian | 398 of strings 809 translated |
+| Indonesian | 786 of strings 809 translated |
+| Italian | 791 of strings 809 translated |
+| Japanese | 784 of strings 809 translated |
+| Khmer | 285 of strings 809 translated |
+| Korean | 742 of strings 809 translated |
+| Dutch | 728 of strings 809 translated |
+| Norwegian | 591 of strings 809 translated |
+| Polish | 727 of strings 809 translated |
+| Portuguese (Brazil) | 784 of strings 809 translated |
+| Russian | 565 of strings 809 translated |
+| Swedish | 712 of strings 809 translated |
+| Turkish | 378 of strings 809 translated |
+| Ukrainian | 371 of strings 809 translated |
+| Vietnamese | 502 of strings 809 translated |
+| Chinese (Simplified, China) | 791 of strings 809 translated |
+| Chinese (Traditional, Taiwan) | 730 of strings 809 translated |
