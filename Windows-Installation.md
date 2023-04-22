@@ -1,7 +1,12 @@
 
-### Install Calibre-Web on Windows
+# Install Calibre-Web on Windows
 
-[Download Installer](https://github.com/janeczku/calibre-web/releases/download/0.6.19/Calibre-Web-Setup.exe)
+## Install Exe version
+
+Download Installer  (*.exe) from [release page](https://github.com/janeczku/calibre-web/releases/latest)
+and install it, by clicking on the downloaded file
+
+## Install from source
 
 Install Python onto Windows (Core or GUI)
 
