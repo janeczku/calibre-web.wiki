@@ -2,7 +2,7 @@
 
 For sending E-Mails to your Kindle, Pocketbook, Smartphone or Tablet you need to setup a e-mailserver in Calibre-Web. The corresponding settings are found in the admin section "Edit E-mail Server Settings".\
 
-If you have installed google-auth-oauthlib and google-api-python-client you can choose to use a FG address for sending emails without having enabled "less secure apps"
+If you have installed google-auth-oauthlib and google-api-python-client you can choose to use a email address for sending emails without having enabled "less secure apps"
 
 1. [Standard SMTP Servers](https://github.com/janeczku/calibre-web/wiki/Setup-Mailserver#Standard-SMTP-Servers)
 2. [Gmail](https://github.com/janeczku/calibre-web/wiki/Setup-Mailserver#Gmail)
