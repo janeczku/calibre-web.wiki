@@ -7,16 +7,16 @@
 #### Main page of Calibre-Web
 ![Main page](images/main_screen.png)
 
-#### Main page of Calibre-Web in alternative Caliblur! Theme
+#### Main page of Calibre-Web in alternative _Caliblur!_ theme
 ![Main page in Caliblur! theme](images/caliblur_main_screen.png)
 
 #### Detailed book view
 ![Book details](images/Book_details.png)
 
-#### Unique capability to edit books's metadata
+#### Unique capability to edit book metadata
 ![Edit books](images/Book_edit.png)
 
-#### Advanced search for finding exactly the books you are searching for
+#### Advanced search for finding exactly the books you are looking for
 ![Advanced search](images/advanced_search.png)
 
 #### Clear admin section
