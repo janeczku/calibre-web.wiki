@@ -29,6 +29,10 @@ I have successfully tested the following OPDS-Readers:
 - Koreader on Kobo (https://github.com/koreader/koreader) has a compatible OPDS browser.
 
 I'm not using all the readers regularly, so issues might appear from time to time. If it's reported I'll try to fix it.
+If there is no space to provide your credentials (e.g. in Moon+ Reader) you can add them to the catalogue link (you will need to urlencode any special characters):
+```
+https://calibre.example.com?auth=username:password
+```
 
 
 ### Download File / Cover not found problems
