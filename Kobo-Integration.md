@@ -25,6 +25,8 @@ If the row does not exist it must be created under the `[OneStoreServices]` grou
 
 Users can generate a URL to sync with Calibre-Web instead by clicking the **Create/View** button under their Calibre-Web profile page.
 
+If you experience issues running calibre-web behind a proxy such as nginx, please see this [issue](https://github.com/janeczku/calibre-web/issues/1891)
+
 ### Sync only selected Shelfs to Kobo
 There is a checkbox for setting the sync to only use specific shelf. If this is ticked new options are showing up on a per-user basis in the Edit Shelf section. For each shelf you can select if the books in it are synced to Kobo reader or not. 
 If the checkbox is not ticked all books are synced to kobo reader. Caution: Syncing all books to kobo reader and then activating this checkbox will archive all books which are not part of a synced shelf after the next sync with your kobo reader. 
