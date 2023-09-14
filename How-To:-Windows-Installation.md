@@ -15,12 +15,11 @@ Ensure you add Python to the environmental variables
 Check if python is reachable via CMD\
 ![Check python](images/check_python.png)
 
-Create a folder called `"Calibre-Web"`, or name it whatever you like and extract the "Calibre-Web" files into the folder
+Create an install folder (this page will use `"C:\Install_Folder"` as an example) that can host a `"Calibre-Web"` folder. Extract the "Calibre-Web" files into the install folder, rename the folder to `"Calibre-Web"`.
 
-Change the directory to the `"Calibre-Web"` folder and run the below command to install the requirements
-
+Change the directory to the `"Calibre-Web"` folder and install the requirements by running:
 ```cmd
-cd C:\Install_Folde\Calibre-Web
+cd C:\Install_Folder\Calibre-Web
 pip install --target vendor -r requirements.txt
 ```
 
