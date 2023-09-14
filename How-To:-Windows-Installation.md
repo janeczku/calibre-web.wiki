@@ -15,16 +15,21 @@ Ensure you add Python to the environmental variables
 Check if python is reachable via CMD\
 ![Check python](images/check_python.png)
 
-Create a folder called "Calibre-Web", or name it whatever you like and extract the "Calibre-Web" files into the folder
+Create a folder called `"Calibre-Web"`, or name it whatever you like and extract the "Calibre-Web" files into the folder
 
-Change the directory to "C:\Calibre-Web" and run the below command to install the requirements
+Change the directory to the `"Calibre-Web"` folder and run the below command to install the requirements
 
-`pip install --target vendor -r requirements.txt`
+```cmd
+cd C:\Install_Folde\Calibre-Web
+pip install --target vendor -r requirements.txt
+```
 
 ### Using Windows Scheduler to auto-run application
 
-Create batch script file (Run_Calibre_Web.bat) name it whatever you want. I put the batch file in "C:\Install_Folder", you can place it where ever you like. You should not place the batch file into the Calibre-Web folder structure, as it will be overwritten by Calibre-Web updates otherwise. Insert the below code into the batch file, change the directories to suit your needs\ 
-"C:\Users\UserName\AppData\Local\Programs\Python\Python37-32\python.exe" "C:\Calibre-Web\cps.py"
+Create batch script file (`Run_Calibre_Web.bat`) name it whatever you want. I put the batch file in `"C:\Install_Folder"`, you can place it where ever you like. You should not place the batch file into the Calibre-Web folder structure, as it will be overwritten by Calibre-Web updates. Insert the below code into the batch file, change the directories to suit your needs:
+```cmd
+"C:\Users\UserName\AppData\Local\Programs\Python\Python37-32\python.exe" "C:\Install_Folder\Calibre-Web\cps.py"
+```
     
 Create Schedule Task\
 ![Create task](images/task_create.png)
@@ -36,7 +41,7 @@ Make sure you select the highlighted areas
 Triggers Tab\
 ![Tasks tigger](images/task_trigger.png)
 
-Actions Tab (I am using "C:\Install_Folder") to place the batch file\
+Actions Tab (I am using `"C:\Install_Folder"`) to place the batch file\
 ![Task action](images/task_action.png)
 
 Settings Tab\
