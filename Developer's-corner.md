@@ -1,8 +1,8 @@
 # Developer's corner
 
 ## Add metadata provider
-Calibre-Web will not be extended by any more metadata providers to download books metadata, but anybody is free to generate its own metadata provider and make it available to the publicity. 
-Generate a new .py file in the `cps/metadata_provider`. The file will be read during the next start of Calibre-Web. The file has to have a calss derived from `Metadata` and has to have a method named `search` returning a list of `MetaRecord`. Working examples can be found in the metadata_provder folder.
+Calibre-Web will not be extended by any more metadata providers to download books metadata, but anybody is free to generate their own metadata provider and make it available to the public. 
+Generate a new .py file in the `cps/metadata_provider` folder. The file will be read during the next start of Calibre-Web. The file must have a class derived from `Metadata` and has to have a method named `search` returning a list of `MetaRecord`. Working examples can be found in the metadata_provider folder.
 Don't forget to add your file to the excluded files during update (check next chapter). 
 
 ## Exclude files from being overwritten during update
