@@ -5,7 +5,7 @@ The following user languages are available:
 | Language  | Translations  |
 | ---------- |:---------:|
 | Czech | 602 of 811 strings translated |
-| German | 809 of 811 strings translated |
+| German | 811 of 811 strings translated |
 | Greek | 636 of 811 strings translated |
 | Spanish | 727 of 811 strings translated |
 | Finnish | 455 of 811 strings translated |
@@ -13,7 +13,7 @@ The following user languages are available:
 | Galician | 784 of 811 strings translated |
 | Hungarian | 398 of 811 strings translated |
 | Indonesian | 786 of 811 strings translated |
-| Italian | 809 of 811 strings translated |
+| Italian | 811 of 811 strings translated |
 | Japanese | 784 of 811 strings translated |
 | Khmer | 285 of 811 strings translated |
 | Korean | 809 of 811 strings translated |
