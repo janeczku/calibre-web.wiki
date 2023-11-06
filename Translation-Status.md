@@ -23,6 +23,7 @@ The following user languages are available:
 | Portuguese | 808 of 811 strings translated |
 | Portuguese (Brazil) | 784 of 811 strings translated |
 | Russian | 565 of 811 strings translated |
+| Slovak | 811 of 811 strings translated |
 | Swedish | 712 of 811 strings translated |
 | Turkish | 378 of 811 strings translated |
 | Ukrainian | 371 of 811 strings translated |
