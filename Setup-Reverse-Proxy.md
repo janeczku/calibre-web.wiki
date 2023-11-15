@@ -16,6 +16,7 @@ In the admin configuration, check the box marked `Allow Reverse Proxy Authentica
 5. [Lighttpd 1.4](https://github.com/janeczku/calibre-web/wiki/Setup-Reverse-Proxy#lighttpd-14)
 6. [Traefik 2.0](https://github.com/janeczku/calibre-web/wiki/Setup-Reverse-Proxy#traefik-200)
 7. [Traefik >= 2.4.1 with Authelia forward auth](https://github.com/janeczku/calibre-web/wiki/Setup-Reverse-Proxy/#traefik--241-with-authelia-forward-auth)
+7.1 [Authelia & Calibre-Web Logout Button](https://github.com/janeczku/calibre-web/wiki/Setup-Reverse-Proxy#authelia--calibre-web-logout-button)
 8. [Traefik 2.6.0 Example with Kobo Sync Fix Enabled](https://github.com/janeczku/calibre-web/wiki/Setup-Reverse-Proxy#traefik-260-example-kobo-sync-fix-enabled)
 9. [Caddy](https://github.com/janeczku/calibre-web/wiki/Setup-Reverse-Proxy#Caddy)
 
