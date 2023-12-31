@@ -88,11 +88,14 @@ If you have trouble downloading books, please check the output of the kobo sync 
 You should get some structured text output where you can check the metadata of the books and also the download links generated.
 
 In the Calibre-Web log the output should be something like the following:
+
+```
 [2022-03-24 18:25:57,201]  INFO {cps.kobo:140} Kobo library sync request received.
 [2022-03-24 18:25:57,201] DEBUG {cps.kobo:141} SyncToken: 0001-01-01 00:00:00,0001-01-01 00:00:00,0001-01-01 00:00:00,0001-01-01 00:00:00,0001-01-01 00:00:00,
 [2022-03-24 18:25:57,201] DEBUG {cps.kobo:143} Kobo: Received unproxied request, changed request port to external server port
 [2022-03-24 18:25:57,300] DEBUG {cps.kobo:215} Books to Sync: 4
 [2022-03-24 18:25:57,492] DEBUG {cps.kobo:280} Remaining books to Sync: 0
+```
 
 
 It's also a good idea to activate the access log in your Calibre-Web instance to check how far the sync process is getting until the error occurs.
