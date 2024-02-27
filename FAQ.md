@@ -27,7 +27,7 @@ I have successfully tested the following OPDS-Readers:
 - Coolreader on Android (Cover pictures are not supported, tested with v3.2.29-1)
 - FBReader on Android (Cover pictures are only displayed with anonymous browsing enabled, tested with v3.0.8)
 - Librera Reader on Android (Catalogue browsing and downloading works, with cover pictures, tested v8.9.158-fdroid)
-- Koreader on Kobo (https://github.com/koreader/koreader) has a compatible OPDS browser.
+- [Koreader](https://github.com/koreader/koreader) on Kobo, Kindle, Android, Desktop OSes and other platforms has a compatible OPDS browser.
 - [Foliate](https://johnfactotum.github.io/foliate/) on Linux (Cover pictures are not supported)
 
 I'm not using all the readers regularly, so issues might appear from time to time. If it's reported I'll try to fix it.
