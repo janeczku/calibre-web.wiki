@@ -5,7 +5,7 @@ Python is a very modular programming language, special functionality can be incl
 
 ### What do I do if I lose my "Admin" password?
 
-If there is more than on admin on your instance, any other admin can generate a new password for your account.
+If there is more than one admin on your instance, any other admin can generate a new password for your account.
 Otherwise, stop your Calibre-Web instance and start Calibre-Web with the commandline option -s [username]:[newpassword], to set a new password for your admin 
 
 
