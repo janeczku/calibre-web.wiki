@@ -95,6 +95,8 @@ if [ "$(ls -A [folder to watch] )" ]; then
 fi
 ```
 
+For more information on automatically detecting new books and importing into your Calibre database, see [this guide](https://github.com/janeczku/calibre-web/wiki/Automatically-import-new-books-(Linux)).
+
 
 ### Login Kobo
 
