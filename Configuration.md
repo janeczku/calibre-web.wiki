@@ -79,9 +79,9 @@ Don't use this setting for "normal" proxing applications.
 
 ### External binaries
 
-#### Path to Calibre E-Book Converter
-You can choose to use calibre's ebook converter to convert ebooks from one format to another. In path to convertertool the path and name of the file ebook-converter (part of calibre) has to be entered. (On Linux usualy /opt/calibre/ebook-convert, for windows it's usually c:\program files\calibre\ebook-convert.exe). Calibre offers a lot of options to modify the behaviour of the ebook-converter, the options can be entered in the E-Book converter settings.\
-The filepicker icon right to the input field can be used to choose the right binary
+#### Path to Calibre Binaries
+You can choose to use [calibre's](https://calibre-ebook.com)) ebook converter to convert ebooks from one format to another and to embedd metadata on downloading and sending via email. In "Path to Calibre Binaries" the path to the calibre executables has to be entered. (On Linux usualy /opt/calibre, for windows it's usually c:\program files\calibre). Calibre offers a lot of options to modify the behaviour of the ebook-converter, the options can be entered in the E-Book converter settings.\
+The filepicker icon right to the input field can be used to choose the right path.
 
 #### Path to Kepubify E-Book Converter
 You can choose to use the [kepubify ebook converter](https://github.com/pgaskin/kepubify/releases/latest) to convert ebooks from epub to Kepub. The filepicker icon right to the input field can be used to choose the right binary. 
