@@ -10,7 +10,6 @@ Currently several options are supported, which are useful for running multiple i
 `-v` shows the current version info and exits\
 `-i ip-address` limits the listening address of the server to the given ip-address\
 `-s user:password` changes the password of user to password and ends Calibre-Web\
-`-f` activates the filepicker for the Calibre Database in the unconfigured/inital mode *)\
 `-l` Allows loading covers from localhost and local network\
 `-d` Dry run of updater to check file permissions in advance, exists Calibre-Web afterwards\
 `-r` Enable public database reconnect route under `/reconnect`
@@ -18,7 +17,6 @@ Currently several options are supported, which are useful for running multiple i
 
 Starting Calibre-Web with `-k "" -c ""`, deactivates the ssl-server, it falls back to non-ssl, so you can change the ssl settings. 
 
-*) This feature is deactivated by default to keep the directory tree of your server private (for security reasons)
 
 ## Environmental variables
 
