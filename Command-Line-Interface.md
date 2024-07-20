@@ -12,7 +12,7 @@ Currently several options are supported, which are useful for running multiple i
 `-s user:password` changes the password of user to password and ends Calibre-Web\
 `-l` Allows loading covers from localhost and local network\
 `-d` Dry run of updater to check file permissions in advance, exists Calibre-Web afterwards\
-`-r` Enable public database reconnect route under `/reconnect`
+`-r` Enable public database reconnect route under `/reconnect`\
 `-o` Allows to specify path and name Calibre-Web logfile
 
 Starting Calibre-Web with `-k "" -c ""`, deactivates the ssl-server, it falls back to non-ssl, so you can change the ssl settings. 
