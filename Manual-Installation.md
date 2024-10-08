@@ -1,6 +1,6 @@
 ### Manual Installation on Linux
 
-If you want to manually install Calibre-Web (“from source”), follow the procedure below.
+If you want to manually install Calibre-Web (“from source”), follow the instructions below.
 
 _These instructions assume a Debian-based Linux distribution (Ubuntu, Raspberry Pi OS...)_
 
@@ -33,7 +33,7 @@ _These instructions assume a Debian-based Linux distribution (Ubuntu, Raspberry 
     **PRO TIP:**
     - Or use `nohup ./venv/bin/python3 cps.py` if you want to exit the terminal window.
 
-6. **[Try it out](https://github.com/janeczku/calibre-web#quick-start)**
+6. **[Try it out!](https://github.com/janeczku/calibre-web#quick-start)**
 
 #### Additional Issues and Considerations:
 
