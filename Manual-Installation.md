@@ -1,4 +1,4 @@
-### Manual Installation on Linux or MacOS
+### Manual Installation on Linux
 
 If you want to manually install Calibre-Web (“from source”), follow the procedure below.
 
