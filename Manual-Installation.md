@@ -10,7 +10,7 @@ _These instructions assume a Debian-based Linux distribution (Ubuntu, Raspberry 
 
    **PRO TIPS**:  
    - On **Ubuntu** and **Debian**, `python3-cryptography` is installed by default, unlike on Raspberry Pi OS.
-   - Installing `python3-cryptography` is not required if you plan to install a newer version using pip as described in Step 5.
+   - Installing `python3-cryptography` is not required if you plan to install a newer version using pip as described in Step 4.
 
 2. **Download and extract Calibre-Web:**
     - `cd /opt`
