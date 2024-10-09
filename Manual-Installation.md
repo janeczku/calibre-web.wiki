@@ -16,7 +16,6 @@ _These instructions assume a Debian-based Linux distribution (Ubuntu, Raspberry 
    - Installing `python3-cryptography` may not required if you install a newer version of `cryptography` using pip, as described in Step 6.
 
 3. **Download and extract Calibre-Web:**
-    - `mkdir -p /opt`
     - `cd /opt`
     - `git clone https://github.com/janeczku/calibre-web`
     - `cd calibre-web`
