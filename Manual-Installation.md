@@ -31,7 +31,7 @@ _These instructions assume a Debian-based Linux distribution (Ubuntu, Raspberry 
 <!--    **PRO TIP:**
     - **If you want a more recent version of `cryptography`** than your OS offers: -->
 
-7. **Run Calibre-Web:** (FYI the command below does NOT come back the prompt, and that's OK!)
+7. **Run Calibre-Web:** (FYI the command below does NOT come back to the prompt, and that's OK!)
     - `./venv/bin/python3 cps.py`
 
     **PRO TIP:**
