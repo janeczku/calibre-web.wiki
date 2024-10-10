@@ -42,7 +42,7 @@ _These instructions assume a Debian-based Linux distribution (Ubuntu, Raspberry 
 <!-- 9. **Exit the root shell when finished**:
     - `exit` -->
 
-#### Additional Issues and Considerations: (several below appear old, and no longer relevant!)
+#### Additional Issues and Considerations: _(several below appear old, or no longer relevant!)_
 
 1. **Raspberry Pi (Raspberry Pi OS)**:
 
