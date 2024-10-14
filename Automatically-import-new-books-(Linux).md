@@ -2,7 +2,7 @@ Calibre web doesn't have an automatic library scan feature, so by default you ha
 
 ## Fully automated setup
 
-If you prefer to have a full calibre-web instance that implements auto import (but without readarr implementation built in), view [Calibre-web Automated](https://github.com/crocodilestick/Calibre-Web-Automator). Otherwise, follow the instructions below.
+If you prefer to have a full calibre-web instance that implements auto import (but without readarr implementation built in), view [Calibre-web Automated](https://github.com/jmarmstrong1207/Calibre-Web-Auto). Otherwise, follow the instructions below.
 
 ## Pre-requisites 
 
