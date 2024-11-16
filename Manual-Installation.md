@@ -9,7 +9,7 @@ _These instructions assume a Debian-based Linux distribution (Ubuntu, Raspberry 
 
 2. **Install git, imagemagick, netifaces, pip, and venv:**
 
-    - `apt install git imagemagick python3-netifaces python3-pip python3-venv`
+    - `apt install git imagemagick python3-pip python3-venv`
 
 3. **Download and extract Calibre-Web:**
     - `cd /opt`
