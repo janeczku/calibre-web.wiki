@@ -5,7 +5,7 @@ The following user languages are available:
 | Language  | Translations  |
 | ---------- |:---------:|
 | Czech | 611 of 843 strings translated |
-| German | 842 of 843 strings translated |
+| German | 843 of 843 strings translated |
 | Greek | 646 of 843 strings translated |
 | Spanish | 740 of 843 strings translated |
 | Finnish | 460 of 843 strings translated |
@@ -16,7 +16,7 @@ The following user languages are available:
 | Italian | 842 of 843 strings translated |
 | Japanese | 796 of 843 strings translated |
 | Khmer | 288 of 843 strings translated |
-| Korean | 821 of 843 strings translated |
+| Korean | 843 of 843 strings translated |
 | Dutch | 820 of 843 strings translated |
 | Norwegian | 602 of 843 strings translated |
 | Polish | 740 of 843 strings translated |
@@ -29,5 +29,5 @@ The following user languages are available:
 | Turkish | 385 of 843 strings translated |
 | Ukrainian | 377 of 843 strings translated |
 | Vietnamese | 508 of 843 strings translated |
-| Chinese (Simplified, China) | 821 of 843 strings translated |
+| Chinese (Simplified, China) | 843 of 843 strings translated |
 | Chinese (Traditional, Taiwan) | 743 of 843 strings translated |
