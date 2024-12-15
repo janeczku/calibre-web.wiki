@@ -4,30 +4,30 @@ The following user languages are available:
 
 | Language  | Translations  |
 | ---------- |:---------:|
-| Czech | 611 of 843 strings translated |
-| German | 843 of 843 strings translated |
-| Greek | 646 of 843 strings translated |
-| Spanish | 740 of 843 strings translated |
-| Finnish | 460 of 843 strings translated |
-| French | 756 of 843 strings translated |
-| Galician | 796 of 843 strings translated |
-| Hungarian | 403 of 843 strings translated |
-| Indonesian | 798 of 843 strings translated |
-| Italian | 842 of 843 strings translated |
-| Japanese | 796 of 843 strings translated |
-| Khmer | 288 of 843 strings translated |
-| Korean | 843 of 843 strings translated |
-| Dutch | 820 of 843 strings translated |
-| Norwegian | 602 of 843 strings translated |
-| Polish | 740 of 843 strings translated |
-| Portuguese | 820 of 843 strings translated |
-| Portuguese (Brazil) | 796 of 843 strings translated |
-| Russian | 571 of 843 strings translated |
-| Slovak | 823 of 843 strings translated |
-| Slovenian | 843 of 843 strings translated |
-| Swedish | 725 of 843 strings translated |
-| Turkish | 385 of 843 strings translated |
-| Ukrainian | 377 of 843 strings translated |
-| Vietnamese | 508 of 843 strings translated |
-| Chinese (Simplified, China) | 843 of 843 strings translated |
-| Chinese (Traditional, Taiwan) | 743 of 843 strings translated |
+| Czech | 614 of 847 strings translated |
+| German | 846 of 847 strings translated |
+| Greek | 649 of 847 strings translated |
+| Spanish | 846 of 847 strings translated |
+| Finnish | 462 of 847 strings translated |
+| French | 759 of 847 strings translated |
+| Galician | 846 of 847 strings translated |
+| Hungarian | 405 of 847 strings translated |
+| Indonesian | 801 of 847 strings translated |
+| Italian | 847 of 847 strings translated |
+| Japanese | 799 of 847 strings translated |
+| Khmer | 290 of 847 strings translated |
+| Korean | 846 of 847 strings translated |
+| Dutch | 823 of 847 strings translated |
+| Norwegian | 605 of 847 strings translated |
+| Polish | 743 of 847 strings translated |
+| Portuguese | 823 of 847 strings translated |
+| Portuguese (Brazil) | 799 of 847 strings translated |
+| Russian | 574 of 847 strings translated |
+| Slovak | 826 of 847 strings translated |
+| Slovenian | 846 of 847 strings translated |
+| Swedish | 728 of 847 strings translated |
+| Turkish | 387 of 847 strings translated |
+| Ukrainian | 379 of 847 strings translated |
+| Vietnamese | 510 of 847 strings translated |
+| Chinese (Simplified, China) | 846 of 847 strings translated |
+| Chinese (Traditional, Taiwan) | 746 of 847 strings translated |
