@@ -20,7 +20,7 @@ Create an install folder (this page will use `"C:\Install_Folder"` as an example
 Change the directory to the `"Calibre-Web"` folder and install the requirements by running:
 ```cmd
 cd C:\Install_Folder\Calibre-Web
-pip install --target vendor -r requirements.txt
+pip install -r requirements.txt
 ```
 
 ### Using Windows Scheduler to auto-run application
