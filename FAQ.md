@@ -11,7 +11,7 @@ Otherwise, stop your Calibre-Web instance and start Calibre-Web with the command
 
 ### How to Backup Calibre-Web Settings?
 
-All settings of Calibre-Web are stored in the app.db in the root folder of the project. If you are using Google Drive as ebook storage than you also need to backup the gdrive.db, settings.yaml and gdrive_credentials files. 
+All settings of Calibre-Web are stored in the app.db in the root folder of the project. If you use Google Drive for ebook storage then you also need to backup the gdrive.db, settings.yaml and gdrive_credentials files. 
 
 
 ### Which OPDS-Readers work with Calibre-Web?
