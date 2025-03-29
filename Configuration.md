@@ -24,6 +24,29 @@ Afterwards the server can only be accessed via SSL. In case of a miss configurat
 -c [certfile location] -k [keyfile location]
 By using "" as certfile/keyfile locations the server runs as non SSL server again. The correct file path can be entered on the config page afterwards. After the next restart without command line options the changed file paths are applied.
 
+### Reverse-Proxy for Secure Self-Hosting
+If you want to self-host calibre-web securely on a remote host, you must not
+let it listen to 0.0.0.0 and you must use TLS/SSL.
+
+The best way to do this is via either an Nginx (best) or Apache reverse-proxy
+in conjunction with [Let's Encrypt](https://letsencrypt.org/getting-started/)
+immediately after you have set up the virtualhost, before you add the reverse proxy location blocks.
+
+For the virtual host configurations for both Nginx and Apache, see these gists:
+* [**Optimized Calibre-web Nginx reverse proxy config**](https://gist.github.com/hopeseekr/292f345b01d598a1fd0dfcf70e8f5fcc)
+* [**Optimized Calibre-web Apache reverse proxy virtual host**](https://gist.github.com/hopeseekr/f044136e791513be061f0c8b27d329cc)
+
+Just replace `read.your.site` with the actual subdomain of your website. Subdirectories may work, but it hasn't been tested.
+
+To set `calibre-web` to listen to localhost, start the command with `-i 127.0.0.4`
+
+To do this via the systemd service:
+
+* Edit `/etc/systemd/system/multi-user.target.wants/calibre-web.service`
+* Change to `ExecStart=/usr/lib/calibre-web/cps.py -i 127.0.0.4`
+* `sudo systemctl daemon-reload; sudo systemctl restart calibre-web`
+
+
 #### Update Channel
 Calibre-Web provides 2 types of update. The Stable channel updates you less frequent from stable release to stable release. All releases are tested on a good base and are made for normal day use. The stable channel is the default setting.\
 The nightly mode includes new features latest bugfixes, and of course newest bugs. It's only recommended to use the nightly channel if you suffer from a certain bug fixed or if you want to be on the leading edge of technology.
