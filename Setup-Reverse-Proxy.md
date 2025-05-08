@@ -19,8 +19,7 @@ In the admin configuration, check the box marked `Allow Reverse Proxy Authentica
 8. [Authelia & Calibre-Web Logout Button](https://github.com/janeczku/calibre-web/wiki/Setup-Reverse-Proxy#authelia--calibre-web-logout-button)
 9. [Traefik 2.6.0 Example with Kobo Sync Fix Enabled](https://github.com/janeczku/calibre-web/wiki/Setup-Reverse-Proxy#traefik-260-example-kobo-sync-fix-enabled)
 10. [Caddy](https://github.com/janeczku/calibre-web/wiki/Setup-Reverse-Proxy#Caddy)
-
-
+11. [Kubernetes: ingress-nginx with Authelia](https://github.com/janeczku/calibre-web/wiki/Setup-Reverse-Proxy/#kubernetes-ingress-nginx-with-authelia)
 
 ### nginx
 
@@ -351,3 +350,24 @@ calibre.mydomain.com {
         }
 }
 ```
+
+### Kubernetes: ingress-nginx with Authelia
+
+Below is a _basic_ example of configuring Proxy Auth for Calibre-Web running on Kubernetes with the commonly used [ingress-nginx](https://github.com/kubernetes/ingress-nginx) controller (not to be confused with the `nginx-ingress` product from F5).
+
+On your Ingress resource, create annotations similar to the following:
+
+```yaml
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  annotations:
+    nginx.ingress.kubernetes.io/auth-method: "GET"
+    nginx.ingress.kubernetes.io/auth-url: "http://authelia.auth.svc.cluster.local:9091/api/authz/auth-request"
+    nginx.ingress.kubernetes.io/auth-signin: "https://authelia.YOUR_DOMAIN.TLD?rm=$request_method"
+    nginx.ingress.kubernetes.io/auth-response-headers: "Remote-User,Remote-Name,Remote-Groups,Remote-Email"
+```
+
+Further Reading:
+* [ingress-nginx annotations](https://kubernetes.github.io/ingress-nginx/user-guide/nginx-configuration/annotations/)
+* [authelia docs](https://www.authelia.com/integration/kubernetes/nginx-ingress/)
