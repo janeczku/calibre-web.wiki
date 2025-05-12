@@ -7,7 +7,7 @@ I'd recommend waiting a little bit for this cautionary message do disappear if y
 Also keep in mind that Kobo devices will **not** sync PDF formatted files.
 
 ## Setup
-As a prerequisite you need to install the dependencies listed in optional-requirements.txt under the Kobo integration section. 
+As a prerequisite you need to install the dependencies listed in [optional-requirements.txt](https://github.com/janeczku/calibre-web/blob/4e67a56ed241b27be3b6b23dfe53721bcba65864/optional-requirements.txt#L46) under the Kobo integration section. 
 
 A simple way to do this is to move them to a `kobo-requirements.txt` file, then run the following for a pip install
 
