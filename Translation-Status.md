@@ -4,6 +4,7 @@ The following user languages are available:
 
 | Language  | Translations  |
 | ---------- |:---------:|
+| Arabic | 847 of 847 strings translated |
 | Czech | 614 of 847 strings translated |
 | German | 846 of 847 strings translated |
 | Greek | 649 of 847 strings translated |
