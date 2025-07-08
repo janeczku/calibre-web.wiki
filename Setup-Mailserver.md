@@ -8,7 +8,7 @@ If you have installed google-auth-oauthlib and google-api-python-client you can 
 2. [Gmail](https://github.com/janeczku/calibre-web/wiki/Setup-Mailserver#Gmail)
 
 
-### Standard SMTP Servers
+### Standard SMTP Servers:
 
 SMTP hostname is the mail-sending server, normally something like smtp.xxx.com. For correct setting of Port and Encryption, please look at the manual of your mail provider. SMTP login and SMTP password are the credentials you are using for sending e-mails. In the from e-mail please enter whatever you want to be shown in the "from field" on the receiver side (Some servers seem to be a bt pitty about what is entered here, you plain email-address should always work).
 
@@ -16,7 +16,32 @@ After finishing the settings you can check if the configuration is correct by hi
 
 The admin user has per default no Kindle-Email address entered, please enter a valid receiving E-Mail address into the corresponding field (admin section user admin, user's own profile settings page). 
 
-### Gmail
+### Using Gmail as your SMTP server by using an "App Password":
+
+For security, I would recommend using a separate dedicated Gmail account for this since we'll be creating a new App Password and that weakens your account security. This works even if you have 2FA or passkeys enabled.
+
+1. Login to the Gmail account you want to send emails from.
+
+2. Go to manage your Google Account, click on security, then 2-Step Verification, then App Passwords.
+
+3. Create a new App Password by typing a name/description, like "Calibre Web" and generate a unique password. Save this new password because you won't be able get to it again.
+
+4. Now configure the Calibre-Web Automated email server settings as follows:
+
+* Email Account Type = Standard Email Account
+* SMTP Hostname = smtp.gmail.com
+* SMTP Port = 587
+* Encryption = STARTTLS
+* SMTP Login = your full email address of the account you just created an App Password for; example myemail@gmail.com
+* SMTP Password = Your new App Password
+* From Email = the same email address used for the SMTP Login
+* Attachment Size Limit = Leave at the default of 25MB unless you need to change this
+
+5. Click the "Save and Send Test Email" button. Your admin account should get a test email from your account you setup the App Password for.
+Congrats, you're done. You'll just have to remember to go into this account every so often and deleted all the emails from the Sent folder so you don't fill up your Gmail account.
+
+
+### Gmail using oauth:
 
 Make sure to have installed google-auth-oauthlib and google-api-python-client from the optional-requirements.txt file. 
 
