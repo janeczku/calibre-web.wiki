@@ -167,3 +167,13 @@ The comic reader supports currently jpg, jpeg, png, gif (but not animated ones) 
 ### Which types of Custom columns are supported?
 
 All types of custom columns are supported except the two "Columns Build from other Columns". From the "Long text, like comments..." column only the HTML formatted version is supported.
+
+### How to access a opds link for a given shelf
+You can directly access a given shelf as an opds library.
+
+You can use the following type of link:
+```
+https://calibre-web.example.com/opds/shelf/{shelf_id}
+```
+
+Be careful not adding any trailing slash to the url.
