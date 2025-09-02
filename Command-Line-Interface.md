@@ -11,7 +11,7 @@ Currently several options are supported, which are useful for running multiple i
 `-i ip-address` limits the listening address of the server to the given ip-address\
 `-s user:password` changes the password of user to password and ends Calibre-Web\
 `-l` Allows loading covers from localhost and local network\
-`-d` Dry run of updater to check file permissions in advance, exists Calibre-Web afterwards\
+`-d` Dry run of updater to check file permissions in advance, exits Calibre-Web afterwards\
 `-r` Enable public database reconnect route under `/reconnect`\
 `-o` Allows to specify path and name Calibre-Web logfile
 
