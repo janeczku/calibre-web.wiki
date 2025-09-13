@@ -52,7 +52,7 @@ Calibre-Web provides 2 types of update. The Stable channel updates you less freq
 The nightly mode includes new features latest bugfixes, and of course newest bugs. It's only recommended to use the nightly channel if you suffer from a certain bug fixed or if you want to be on the leading edge of technology.
 
 #### Trusted Hosts
-Enter additional trusted hosts as comma seperated list in this field. Additional hosts are needed for e.g. third party theming. Otherwise just lease the field empty  
+Enter additional trusted hosts as comma seperated list in this field. Additional hosts are needed for e.g. third party theming. Otherwise just leave the field empty  
 
 ### Logfile Configuration
 
