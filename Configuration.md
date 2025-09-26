@@ -11,6 +11,10 @@ Example: /folder with space
 
 With all installed G Drive dependencies a checkbox **Use Google Drive?** will show up. The further configuration steps for the G Drive integration are described [here](https://github.com/janeczku/calibre-web/wiki/G-Drive-Setup#using-google-drive-integration) 
 
+In case you don't have any valid Calibre database, you can create one with this command :
+``calibredb restore_database --really-do-it --with-library /books``
+If you encounter an error with a missing .calnotes file : ``mkdir /books/.calnotes``
+
 ## Basic Configuration:
 
 ### Server Configuration:
