@@ -1,4 +1,4 @@
-### Start Calibre-Web as service under Linux with systemd
+## Start Calibre-Web as service under Linux with systemd
 
 If you want to get Calibre-Web started automatically after reboot follow this instructions. Create a file `cps.service` as root in the folder /etc/systemd/system with the following content:
 
@@ -21,7 +21,7 @@ ExecStart={path to starterfile}
 WantedBy=multi-user.target
 ```
 
-Another option is using `{path to correct pythoninstance} -m cps` in the ExecStart line of the starterfile. The correct python instance depends on how you installed Calibre-Web via pip (e.g. virtual environment, system interpreter)
+Another option is using `{path to correct pythoninstance} -m cps` in the ExecStart line of the starterfile. The correct python instance depends on how you installed Calibre-Web via pip (e.g. virtual environment, system interpreter).
 
 
 ### Service file for manual installation ("from source")
