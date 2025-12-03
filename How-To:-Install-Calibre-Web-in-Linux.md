@@ -1,4 +1,4 @@
-## Installation in Alpine Linux
+## Alpine Linux
 _Tested on Alpine Linux 3.21.x Virtual_
 
 Install Python 3.x packages (select virtualenv only if you plan to use it)
@@ -31,7 +31,9 @@ Run calibre-web
 /opt/calibre-web/bin/cps
 ```
 
-## Installation in Linux Mint 20:
+## Linux Mint
+
+### Linux Mint 20
 
 Before installing Calibre-Web we have to install component: python3-pip
 
@@ -68,7 +70,7 @@ DANGER: Never close the terminal. To start Calibre-Web at startup, please take a
 
 Important (if not started as service): If we turn on or reboot Linux Mint we have to open a terminal inside the Calibre-Web directory and run: [folder where calibre web is installed]/venv/bin/python3 cps.py 
 
-## Installation in Linux Mint 19:
+### Linux Mint 19
 
 Before installing Calibre-Web we have to install several components: python3-pip, python3-dev, setuptools, wheel.
 
