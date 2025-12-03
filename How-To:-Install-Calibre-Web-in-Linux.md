@@ -1,3 +1,10 @@
+## ToC
+
+* [Alpine Linux](#alpine-linux)
+* [Linux Mint](#linux-mint)
+    - [Linux Mint 20](#linux-mint-20)
+    - [Linux Mint 19](#linux-mint-19)
+
 ## Alpine Linux
 _Tested on Alpine Linux 3.21.x Virtual_
 
