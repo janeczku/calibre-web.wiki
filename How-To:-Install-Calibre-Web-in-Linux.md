@@ -1,3 +1,36 @@
+## Installation in Alpine Linux
+_Tested on Alpine Linux 3.21.x Virtual_
+
+Install Python 3.x packages (select virtualenv only if you plan to use it)
+```
+doas apk add python3 py3-pip py3-virtualenv py3-virtualenv-pyc
+```
+
+Install packages to compile wheel extensions
+```
+doas apk add build-base linux-headers python3-dev
+```
+
+Create a virtual environment with venv or virtualenv
+```
+# venv
+doas python3 -m venv /opt/calibre-web
+# virtualenv
+doas python3 -m virtualenv /opt/calibre-web
+```
+
+Install calibre-web in the venv
+```
+/opt/calibre-web/bin/python3 -m pip install calibreweb
+```
+
+Run calibre-web
+```
+/opt/calibre-web/bin/python3 -m calibreweb
+# alternatively
+/opt/calibre-web/bin/cps
+```
+
 ## Installation in Linux Mint 20:
 
 Before installing Calibre-Web we have to install component: python3-pip
