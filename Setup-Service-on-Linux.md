@@ -1,4 +1,41 @@
-## Start Calibre-Web as service under Linux with systemd
+Follow the instructions for the init system your distribution is using
+
+## OpenRC
+
+Create `/etc/init.d/calibre-web`:
+
+```shell
+#!/sbin/openrc-run
+
+description="Calibre-Web"
+
+depend() {
+        need net
+        after firewall
+}
+# Calibre-Web does not know how to background itself
+command_background=true
+# Insert the command you decided to use to start calibre-web
+command="/opt/calibre-web/bin/cps"
+# Change if needed
+command_args="-o /var/log/calibre-web.log"
+# RC_SVCNAME variable contains the name of this service
+pidfile="/run/${RC_SVCNAME}.pid"
+# user:group the command should run under
+command_user="calibreweb:calibreweb"
+```
+
+Ensure file mode
+```shell
+doas chmod 0755 /etc/init.d/calibre-web
+```
+
+And start the system
+```shell
+doas rc-service calibre-web start
+```
+
+## Systemd
 
 If you want to get Calibre-Web started automatically after reboot follow this instructions. Create a file `cps.service` as root in the folder /etc/systemd/system with the following content:
 
