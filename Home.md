@@ -35,5 +35,8 @@
 ##### TXT file reader and PDF reader
 
 #### OPDS viewers are supported
+
+Using `/opds` endpoint to access it.
+
 ![Marvin list](images/opds_marvin3_list.png)
 ![Chunky list](images/opds_chunky.png)
