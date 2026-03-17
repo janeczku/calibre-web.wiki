@@ -115,3 +115,21 @@ proxy_buffer_size   1024k;
 
 If you are using a reverse proxy you may have to change the `api_endpoint` link to `https://` instead of `http://`
 You might also need to force "proxy_set_header X-Scheme https;" as per https://github.com/janeczku/calibre-web/issues/2960
+
+
+Nginx-manager on Truenas Scale over https connection example:
+
+```
+proxy_busy_buffers_size 1024k;
+proxy_buffers 4 512k;
+proxy_buffer_size 512k;
+location / {
+    proxy_set_header Host               $http_host;
+    proxy_set_header X-Real-IP          $remote_addr;
+    proxy_set_header X-Forwarded-For    $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Host   $http_host;
+    proxy_set_header X-Forwarded-Proto  https;
+    proxy_set_header X-Scheme           https;
+    proxy_set_header X-Script-Name      /;
+    proxy_pass http://truenasIP:calibre-web-container-port; # e.g. proxy_pass http://192.168.2.3:31067;
+```
