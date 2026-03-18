@@ -130,6 +130,10 @@ location / {
     proxy_set_header X-Forwarded-Host   $http_host;
     proxy_set_header X-Forwarded-Proto  https;
     proxy_set_header X-Scheme           https;
-    proxy_set_header X-Script-Name      /;
+    proxy_set_header Upgrade            $http_upgrade;
+    proxy_set_header Connection         $http_connection;
+    proxy_http_version 1.1;
     proxy_pass http://truenasIP:calibre-web-container-port; # e.g. proxy_pass http://192.168.2.3:31067;
+}
+
 ```
