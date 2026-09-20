@@ -1,6 +1,6 @@
 ## Deploying Calibre on Easypanel
 
-[Easypanel](https://easypanel.io) it's a modern server control panel. You can use it to deploy Calibre on your own server.
+[Easypanel](https://easypanel.io/) can deploy Calibre-Web with one click using its [official template](https://easypanel.io/templates/calibre-web), which runs the LinuxServer Docker image above for you.
 
 [![Deploy to Easypanel](https://easypanel.io/img/deploy-on-easypanel-40-outline.svg)](https://easypanel.io/docs/templates/calibre)
 
