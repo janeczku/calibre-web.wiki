@@ -1,0 +1,51 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="Eslint" enabled="true" level="WARNING" enabled_by_default="true" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="selenium" />
+          <option value="virtualenv" />
+          <option value="ldaptor" />
+          <option value="psutil" />
+          <option value="public" />
+          <option value="pycurl" />
+          <option value="pyOpenSSL" />
+          <option value="Pillow" />
+          <option value="diffimg" />
+          <option value="fpdf2" />
+          <option value="Pikepdf" />
+          <option value="beautifulsoup4" />
+          <option value="rarfile" />
+          <option value="mutagen" />
+          <option value="mitmproxy" />
+          <option value="protobuf" />
+          <option value="Flask-Login" />
+          <option value="iso-639" />
+          <option value="fs.googledrivefs" />
+          <option value="keyring" />
+          <option value="paramiko" />
+          <option value="pdfkit" />
+          <option value="hiredis" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyUnresolvedReferencesInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredIdentifiers">
+        <list>
+          <option value="int.asc" />
+          <option value="int.desc" />
+          <option value="float.label" />
+          <option value="str.desc" />
+          <option value="str.asc" />
+          <option value="str.label" />
+          <option value="int.in_" />
+          <option value="int.op" />
+          <option value="int.notin_" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="TsLint" enabled="true" level="WARNING" enabled_by_default="true" />
+  </profile>
+</component>
