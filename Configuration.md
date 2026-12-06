@@ -9,6 +9,10 @@ The location of a valid metadata.db file as created by the Calibre program. The 
 The icon at the end of the input field can be used to conveniently select the desired file location. 
 Example: /folder with space
 
+**Separate Book Files from Library:**\
+If your `metadata.db` and your actual book files are in different locations, enable **Separate Book Files from Library** and set the second path in **config_calibre_split_dir**.  
+This is useful for setups where metadata and content are stored on different mounts.
+
 With all installed G Drive dependencies a checkbox **Use Google Drive?** will show up. The further configuration steps for the G Drive integration are described [here](https://github.com/janeczku/calibre-web/wiki/G-Drive-Setup#using-google-drive-integration) 
 
 In case you don't have any valid Calibre database, you can create one with this command :
@@ -56,7 +60,7 @@ Calibre-Web provides 2 types of update. The Stable channel updates you less freq
 The nightly mode includes new features latest bugfixes, and of course newest bugs. It's only recommended to use the nightly channel if you suffer from a certain bug fixed or if you want to be on the leading edge of technology.
 
 #### Trusted Hosts
-Enter additional trusted hosts as comma seperated list in this field. Additional hosts are needed for e.g. third party theming. Otherwise just leave the field empty  
+Enter additional trusted hosts as comma separated list in this field. Additional hosts are needed for e.g. third party theming. Otherwise just leave the field empty  
 
 ### Logfile Configuration
 
@@ -68,12 +72,15 @@ You can specify a different name and different location for the logfile. logfile
 You can use "/dev/stderr" to log to standard-error or "/dev/stdout" to log to the standard output. This magic pathes also work for windows installations
 
 #### Enable Access Log
-If activated Calibre-Web logs every request to the server in a seperate file (access.log per default). The path and name of the file can be changed with the same rules as mentioned in **Location and name of Logfile**  
+If activated Calibre-Web logs every request to the server in a separate file (access.log per default). The path and name of the file can be changed with the same rules as mentioned in **Location and name of Logfile**  
 
 ### Feature Configuration
 
 #### Convert non-English characters in title and author while saving to disk:
-In the default behavior Calibre-Web converts all title and author names for saving to disk to their phonetic ASCII representation. To avoid this (especially for CJK-Languages) and keep the unicode chacacters uncheck this setting. 
+In the default behavior Calibre-Web converts all title and author names for saving to disk to their phonetic ASCII representation. To avoid this (especially for CJK-Languages) and keep the unicode characters uncheck this setting. 
+
+#### Embed metadata to ebook file on download/conversion/e-mail
+If enabled, Calibre-Web writes metadata back into the downloaded/converted/sent file (requires configured Calibre/Kepubify binaries).
 
 ### Enable Uploading:
 Tick to enable uploading of PDF, kepub, epub, FB2, TXT, Mobi, AZW, AZW3, HTML, RTF, ODT, DJVU, PRC, DOC, DOCX, MP3, M4A, M4B, CBR, CBZ, and CBT files. The allowed file formats can be changed by editing the **Allowed Upload Fileformats** list. If imagemagick library is installed, covers can be extracted from some (PDF, epub, CBT, CBZ) of the uploaded file formats. With installed rarfile covers from cbr files can be extracted also. If a language viewing restriction is applied while uploading the book, book language is automatically set to this language to allow the user to view the recently uploaded book. 
@@ -100,34 +107,116 @@ On your ebook reader (or any other device you want to get logged in) you click o
 #### Enable Kobo sync
 It's possible to sync your kobo reader with Calibre-Web. Configuration details are described [here](https://github.com/janeczku/calibre-web/wiki/Kobo-Integration).
 
+Additional Kobo options:
+- **Proxy unknown requests to Kobo Store:** forwards unknown or unsupported Kobo API calls to Kobo.
+- **Server External Port (for port forwarded API calls):** this is used for generated Kobo API/download URLs when Calibre-Web is reached through port forwarding without reverse-proxy URL headers.  
+  Set it to the same value as **Server Port** if you want to disable this override behavior.  
+  If your externally reachable port differs (for example internal `8083`, external `443`), set it to the external port (`443` in this example).  
+  In a properly configured reverse proxy setup (forwarded host/scheme/port headers), this value is usually not needed.
+- **Number of items to sync at once:** default is `100`. Reduce this value if Kobo sync requests time out or sync stability issues occur.
+
 #### Allow Reverse Proxy Authentication
-If you're using this feature, it's assumed that there's no access to the Calibre-Web service without going through the proxy responsible for setting the headers, as it allows for unchallenged login (i.e., it assumes the login challenge happens upstream, in some SSO flow).
-Don't use this setting for "normal" proxing applications. 
+This setting is **not** for using a reverse proxy in general (Nginx/Apache/Traefik/Caddy in front of Calibre-Web).
+It is only for setups where the reverse proxy already authenticates users (for example Single Sign-On (SSO)) and passes the authenticated identity to Calibre-Web via trusted headers.
+When enabled, Calibre-Web accepts that upstream identity and can log users in without showing its own login challenge.
+Therefore Calibre-Web must not be directly reachable from untrusted networks and must only be reachable through the trusted proxy.
+Current related options:
+- **Reverse Proxy Header Name**
+- **Reverse Proxy Trusted IPs/CIDRs (Comma Separated)**
+- **Enable Reverse Proxy Shared Secret Header**
+- **Reverse Proxy Shared Secret Header Name**
+- **Reverse Proxy Shared Secret**
+
+What these options are used for:
+- **Reverse Proxy Header Name:** the HTTP header that contains the authenticated username/user identifier from your reverse proxy (for example after Single Sign-On (SSO) login).
+- **Reverse Proxy Trusted IPs/CIDRs (Comma Separated):** limits which proxy source IPs are allowed to provide trusted auth/forwarded headers. Headers from other source IPs are ignored for security reasons.  
+  Format: comma-separated IPv4/IPv6 addresses and/or CIDR ranges, for example `127.0.0.1,::1`, `192.168.1.10,10.0.0.0/24`, or `203.0.113.5,2001:db8::/32`.
+- **Enable Reverse Proxy Shared Secret Header:** adds a second validation factor for header-based login by requiring a secret header/value pair from the proxy.
+- **Reverse Proxy Shared Secret Header Name:** the name of the secret HTTP header that your proxy sends to Calibre-Web.
+- **Reverse Proxy Shared Secret:** the expected secret value for that header; Calibre-Web only accepts reverse-proxy authentication when this value matches.
+
+Only enable this setup when Calibre-Web is exclusively reachable behind a trusted reverse proxy.
+
+#### Login type (Standard / LDAP / OAuth)
+Depending on installed dependencies, you can select the authentication backend:
+- Standard Authentication
+- LDAP Authentication
+- OAuth
 
 ### External binaries
 
 #### Path to Calibre Binaries
-You can choose to use [calibre's](https://calibre-ebook.com)) ebook converter to convert ebooks from one format to another and to embedd metadata on downloading and sending via email. In "Path to Calibre Binaries" the path to the calibre executables has to be entered. (On Linux usualy /opt/calibre, for windows it's usually c:\program files\calibre). Calibre offers a lot of options to modify the behaviour of the ebook-converter, the options can be entered in the E-Book converter settings.\
+You can choose to use [calibre's](https://calibre-ebook.com)) ebook converter to convert ebooks from one format to another and to embed metadata on downloading and sending via email. In "Path to Calibre Binaries" the path to the calibre executables has to be entered. (On Linux usually /opt/calibre, for windows it's usually c:\program files\calibre). Calibre offers a lot of options to modify the behaviour of the ebook-converter, the options can be entered in the E-Book converter settings.\
 The filepicker icon right to the input field can be used to choose the right path.
+
+#### Calibre E-Book Converter Settings
+Additional command-line options for `ebook-convert` can be set here.
 
 #### Path to Kepubify E-Book Converter
 You can choose to use the [kepubify ebook converter](https://github.com/pgaskin/kepubify/releases/latest) to convert ebooks from epub to Kepub. The filepicker icon right to the input field can be used to choose the right binary. 
+
+#### Location of Unrar binary
+This setting is required for Calibre-Web to read metadata and extract covers from `.cbr` archives.  
+Set this to the directory containing the unrar binary.
 
 ### Using Goodreads integration
 This menu is only showing up if the optional dependencies "goodreads" and "python-Levenshtein" are installed. You need to have an API key with goodreads (www.goodreads.com) to use the feature. Currently, showing authors information are supported (view books by author).\
 Goodreads no longer allows to create new api tokens. The service will probably be discontinued sooner or later, so this feature will not be expanded.\
 <img src="images/goodreads.png" height="600">
  
+### Using Google Books API key
+You can optionally add a Google Books API key to improve metadata/book lookup behavior where Google Books is used.
+This is especially helpful if you run many searches/lookups in a short time and hit request limits without an API key.
+If the Google Books website/API rate limit is triggered, using your own API key usually improves reliability and reduces failed lookups.
 
 ### Using LDAP for user handling
 The configuration for LDAP login is described [here](https://github.com/janeczku/calibre-web/wiki/LDAP-Login).
+
+### Security Settings
+
+#### Limit failed login attempts
+Enables rate limiting for failed login attempts. Backend connection and backend options can be configured through:
+- **Configure Backend for Limiter**
+- **Options for Limiter Backend**
+
+Limiter backend details:
+- `Configure Backend for Limiter` maps to Flask-Limiter `RATELIMIT_STORAGE_URI` (for example memory/redis/memcached/mongodb backends).
+- `Options for Limiter Backend` maps to Flask-Limiter `RATELIMIT_STORAGE_OPTIONS`.
+- Storage backend and URI formats are documented in the limits library docs:  
+  https://limits.readthedocs.io/en/stable/storage.html
+- General Flask-Limiter configuration reference:  
+  https://flask-limiter.readthedocs.io/en/stable/configuration.html
+
+#### Check if file extensions match file content on upload
+Validates uploaded files against their content type to reduce extension spoofing.
+
+#### Session protection
+Two levels are available:
+- **Basic**
+- **Strong**
+
+When should you use **Basic** session protection?
+- If users frequently change IP/network during a session (mobile data, unstable VPN, roaming Wi-Fi, Cloudflare Tunnel/proxy setups with changing client characteristics).
+- If Calibre-Web is behind reverse proxies/load balancers where client network properties are not stable.
+- If **Strong** causes too many forced re-logins in your environment.
+
+Use **Strong** if your environment is stable and you prefer stricter session hijack protection.
+
+#### User password policy
+If enabled, password validation rules can be configured:
+- Minimum password length (1-40)
+- Enforce number
+- Enforce lowercase characters
+- Enforce uppercase characters
+- Enforce characters (CJK support related)
+- Enforce special characters
 
 ## UI Configuration:
 
 ### View Configuration:
 
 #### Title
-The title of the instance of Calibre-Web can be changed (useful if you are having more than on instance running). The name is shown in  the upper left corner of the web page.
+The title of the instance of Calibre-Web can be changed (useful if you are having more than one instance running). The name is shown in  the upper left corner of the web page.
 
 #### Books per page
 Limits the number of book covers shown on one page (and the number of books loading during the infinite scrolling mode). To prevent the infinite scrolling mode set the "Books per page" to a number displayed on one page in your browser. In this case you will see pagination information on the bottom of the page (only valid for the Standard Theme) 
@@ -139,7 +228,7 @@ Limits the number of books showing up in the random books section. To deactivate
 If books having many authors, cover view pages can be very confusing. Therefore, it's possible to limit the number of authors shown in this case. Entering a zero deactivates this feature and all authors are shown.
 
 #### Theme
-Currently Calibre-Web supports two theme, the Standard light one, and the dark Caliblur! plex like theme.
+Theme selection is done via the installed themes list (for example Standard or Caliblur).
 
 #### Regular expression for ignoring columns and Link read/unread status to Calibre column
 If you're having a Boolean custom column in Calibre you can use it as a "global" read/unread status (only useful in single user environments) In this case you can select this column in the Link read status. After saving the Read/Unread selection on each book is read from this column and also saved to this field in the calibre-database. Furthermore you should Enter this column name to the "Regular expression for ignoring columns", so the column isn't showing up twice in Calibre-Web.\
@@ -168,6 +257,23 @@ Calibre stores internally the title and a "sorted title". Title often starting w
 The options selected in this section define the access rights and visibility new users having upon registering, and the default settings for newly created users by the admin (can be changed during initial creation, or later by admins).
 The visibility (except Visibility Restriction settings) can be changed by the users themselves later on. The Guest user (User for anonymous access) is an except from this, only admins can change the visibility for the Guest user. 
 
+#### Default settings for new users
+You can predefine initial permissions for newly created users, including:
+- Admin User
+- Allow Downloads
+- Allow eBook Viewer
+- Allow Uploads (if uploads are globally enabled)
+- Allow Edit
+- Allow Delete Books
+- Allow Changing Password
+- Allow Editing Public Shelves
+- Default Language (UI locale)
+- Default Visible Language of Books
+
+#### Default visibilities for new users
+You can preselect which sidebar sections/features are visible by default and whether random books are shown in detail view.
+Additionally, allowed/denied tags and allowed/denied custom column values can be defined as defaults.
+
 #### Visibility Restrictions based on Calibre Custom Column
 You can allow and deny the visibility of books based on the content of the Custom Column selected by `View Restriction based on Calibre Custom Column` setting. You can define a default Visibility in the `Default Visibility for New Users` section. Admins can change their own visibility restrictions on their own user settings page. Allowed column types are "Text, column shown in the Tag Browser" and "Comma separated text"  You can restrict the visibility to only certain entries in this column (like user is only allowed to view books with entry "Kids") by allowing this Column entry, or exclude certain entries (like user is not allowed to view books with entry "Adult"). Allowing and denying content based on Custom Columns can be combined and can also be combined with restricts based on tags.
 
@@ -177,4 +283,3 @@ You can allow and deny the visibility of books based on `tags`. You can define a
 
 # eBook Viewer and eBook Download
 The integrated eBook viewer is available for pdf, epub, djvu, txt and cbr, cbz and cbt files. The option is showing up if user has the right to `View Ebooks`. If you are upgrading from older versions, it might be possible that the admin user lost the right to download or view books.
-

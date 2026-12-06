@@ -12,7 +12,7 @@ If you have installed google-auth-oauthlib and google-api-python-client you can 
 
 SMTP hostname is the mail-sending server, normally something like smtp.xxx.com. For correct setting of Port and Encryption, please look at the manual of your mail provider. SMTP login and SMTP password are the credentials you are using for sending e-mails. In the from e-mail please enter whatever you want to be shown in the "from field" on the receiver side (Some servers seem to be a bt pitty about what is entered here, you plain email-address should always work).
 
-After finishing the settings you can check if the configuration is correct by hitting "Save setings and send Test E-Mail". Please check afterwards in the task section if the e-mail could be send successfully. If not you can change the loglevel to DEBUG and take a deeper look in the communication-packets and error messages exchanged (logfile calibre-web.log in the root folder of your installation for a manual installed Calibre-Web or in ~/.calibre-web if installed via pip).
+After finishing the settings you can check if the configuration is correct by hitting "Save settings and send Test E-Mail". Please check afterwards in the task section if the e-mail could be sent successfully. If not you can change the loglevel to DEBUG and take a deeper look at the communication packets and exchanged error messages (logfile calibre-web.log in the root folder of your installation for a manually installed Calibre-Web or in ~/.calibre-web if installed via pip).
 
 The admin user has per default no Kindle-Email address entered, please enter a valid receiving E-Mail address into the corresponding field (admin section user admin, user's own profile settings page). 
 
@@ -115,4 +115,3 @@ If public registration is enabled you can limit the domains of e-mail addresses 
 7. Exit container shell and restart container, then test email send. Should work.
 
 Src: https://github.com/janeczku/calibre-web/issues/2254#issuecomment-1100838560
-

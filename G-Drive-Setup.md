@@ -29,7 +29,7 @@ To use Google Drive integration, you have to use the Google Developer Console to
 ![Configure Consent screen](images/gdrive/consent_screen.png)
 
 8. Enter\
-your e-mail adress,\
+your e-mail address,\
 the applications name,\
 the domain name of your application \
 and add scope for '../auth/drive':

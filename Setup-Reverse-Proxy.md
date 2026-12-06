@@ -2,6 +2,13 @@
 
 Reverse proxy configuration examples for apache, nginx and IIS (on Windows) to use Calibre-Web:
 
+If your proxy does not allow custom request headers, Calibre-Web can apply equivalent reverse-proxy overrides via environment variables:
+
+- `PROXY_SCRIPT_NAME` (equivalent to `X-Script-Name`)
+- `PROXY_SCHEME` (equivalent to `X-Scheme` / `X-Forwarded-Proto`)
+- `PROXY_HOST` (equivalent to `X-Forwarded-Host`)
+- `PROXY_PORT` (explicit host port override)
+
 ### Login via Header from Upstream Authentication Source
 
 If your reverse proxy has some kind of authentication mechanism, you can configure Calibre-Web to log users in based on headers received from the proxy. If using this feature, it's important that only the proxy is exposed to users, because if the Calibre-Web instance is at all directly exposed to traffic, then a malicious user will be able to log in as any user that exists via simply setting a header.
@@ -159,7 +166,7 @@ Add the server variable:
 
 ![server variable](images/iis_6.png)
 
-(The local is comming on it's own) with UNDERSCORE and excact Name:
+(The `HTTP_` prefix is added automatically) with underscore and exact name:
 `HTTP_X-SCRIPT_NAME`
 
 Then add Reverse Proxy Rules:

@@ -1,92 +1,111 @@
-### What to do with problems during installation with error message "Import-Error"?
+### What should I do if installation fails with an `ImportError`?
 
-Python is a very modular programming language, special functionality can be included to the program by "importing modules". If one of these modules isn't found you get the error message 'ImportError: No module named xxxx'. This shouldn't happen, you normally can solve this by installing the missing module with `pip[3] --target vendor install [module-name]`. Pip3 is normally used if you are using python 3.x - depending on the distro it could also be named pip.
-
-
-### What do I do if I lose my "Admin" password?
-
-If there is more than one admin on your instance, any other admin can generate a new password for your account.
-Otherwise, stop your Calibre-Web instance and start Calibre-Web with the commandline option -s [username]:[newpassword], to set a new password for your admin 
+Python loads features via modules. If a module is missing, you may see an `ImportError`.
+In most cases, dependencies were installed in a different Python environment than the one used to run Calibre-Web.
+Install dependencies in the active environment (for example via `pip install -r requirements.txt` and optional requirements when needed), then restart Calibre-Web.
 
 
-### How to Backup Calibre-Web Settings?
+### What do I do if I lose my admin password?
 
-All settings of Calibre-Web are stored in the app.db in the root folder of the project. If you use Google Drive for ebook storage then you also need to backup the gdrive.db, settings.yaml and gdrive_credentials files. 
+In all recovery methods, you need the exact admin account username.
+
+If an email server is configured, you can reset the password yourself via the "Forgot password" flow on the login page.
+
+If there is more than one admin on your instance, another admin can reset your password.
+Otherwise, stop Calibre-Web and start it with the command-line option `-s [username]:[newpassword]` to set a new password.
 
 
-### Which OPDS-Readers work with Calibre-Web?
+### How do I back up Calibre-Web settings?
 
-I have successfully tested the following OPDS-Readers:
+Calibre-Web settings are stored in `app.db` in your Calibre-Web settings directory (for example `~/.calibre-web`, or the path configured via `-p` / `CALIBRE_DBPATH`).
+Back up `.key` as well, because it is required to decrypt encrypted values in `app.db`.
+If you use Google Drive integration, also back up `gdrive.db`, `settings.yaml`, and the Google Drive credential files.
+
+
+### Which OPDS readers work with Calibre-Web?
+
+The following OPDS readers were tested successfully:
 - Chunky on iOS (mainly for comics)
 - TapTap Comic and Ebook Reader on iOS and Android
 - JustRead on iOS and Android
-- Calibre-Companion on Android (Book downloads viewing book details are also supported with this reader even it's not using the standard opds features). Download is only working with anonymous browsing enabled
+- Calibre-Companion on Android (book download and viewing book details are supported, even though it does not use all standard OPDS features). Download works only with anonymous browsing enabled.
 - Kybook 1/2/3 on iOS
 - Megareader on iOS (download seems not to work)
-- moon+ on Android (Cover pictures are only displayed with anonymous browsing enabled, tested with v4.5.7)
-- ebookdroid on Android (Download is only working with anonymous browsing enabled with v2.6.3)
-- Coolreader on Android (Cover pictures are not supported, tested with v3.2.29-1)
-- FBReader on Android (Cover pictures are only displayed with anonymous browsing enabled, tested with v3.0.8)
-- Librera Reader on Android (Catalogue browsing and downloading works, with cover pictures, tested v8.9.158-fdroid)
-- [Koreader](https://github.com/koreader/koreader) on Kobo, Kindle, Android, Desktop OSes and other platforms has a compatible OPDS browser.
-- [Foliate](https://johnfactotum.github.io/foliate/) on Linux (Cover pictures are not supported)
+- Moon+ on Android (cover pictures are only displayed with anonymous browsing enabled, tested with v4.5.7)
+- Ebookdroid on Android (download only works with anonymous browsing enabled, tested with v2.6.3)
+- Coolreader on Android (cover pictures are not supported, tested with v3.2.29-1)
+- FBReader on Android (cover pictures are only displayed with anonymous browsing enabled, tested with v3.0.8)
+- Librera Reader on Android (catalog browsing, downloading, and cover display work, tested with v8.9.158-fdroid)
+- [KOReader](https://github.com/koreader/koreader) on Kobo, Kindle, Android, desktop OSes, and other platforms has a compatible OPDS browser
+- [Foliate](https://johnfactotum.github.io/foliate/) on Linux (cover pictures are not supported)
 
-I'm not using all the readers regularly, so issues might appear from time to time. If it's reported I'll try to fix it.
+Not all readers are used regularly, so behavior may change over time.
 
-If there is no space to provide your credentials (e.g. in Moon+ Reader) you can add them to the catalogue link (you will need to urlencode any special characters):
+If there is no separate credential field (for example in Moon+ Reader), use a basic-auth URL (URL-encode special characters in username/password if needed):
 ```
-https://calibre-web.example.com/opds?auth=username:password
-```
-or
-```
-https://username:password@calibre-web.example.com/opds
+https://<username>:<password>@calibre-web.example.com/opds
 ```
 
 
-### Download File / Cover not found problems
+### Why do I get "download file" or "cover not found" errors?
 
-Why is my epub xxx.epub not working in the reader?
-Calibre-Web uses the futurepress-javascript-epub-reader library to display epubs. Unfortunately some ebooks aren't fully specification compliant, and the epub-reader library has it's own limitations and errors, so from time to time certain ebook aren't displayable by Calibre-Web.
+Common causes are:
+- reverse-proxy path/scheme/host misconfiguration (for example missing forwarded headers or script-name setup)
+- incorrect file/folder permissions
+- EPUB reader limitations or invalid EPUB files
+For further diagnosis, check the Calibre-Web log. As an admin, you can open the log viewer directly from within the app.
 
-
-### Why don't you support Calibre's virtual Libs?
-
-Virtual libraries are implemented as searches in Calibre's own searching language. Supporting this would mean a complete reimplementation of Calibre's searching functions, which is a bit out of my time and Calibre-Web's feature scope.
-
-
-### What is the maximum file-size which can be uploaded through Calibre-Web?
-
-Calibre-Web's default server ('tornado') limits the uploaded file size to 200MB, 'Gevent' the server from the optional requirement has no hardcoded limit (or nothing I'm aware of).
+For EPUB rendering, Calibre-Web depends on a browser-based reader stack. Some EPUB files are not fully specification-compliant, and reader-side limitations still exist, so certain files may fail to open or display correctly.
 
 
-### My file is smaller than 200MB, but I get a '413 - Request Entity To Large' error message
 
-If you are using some additional systems like a proxy or reverse proxy, they must be configured to support the file size as well. See [https://www.keycdn.com/support/413-request-entity-too-large](https://www.keycdn.com/support/413-request-entity-too-large) for a possible fix.
+### Why doesn’t Calibre-Web support Calibre virtual libraries?
 
-
-### Can Calibre-Web execute malicious code in an epub? 
-
-If you just organize your epubs with Calibre-Web, the content of the epub is not touched, and nothing gets to execution.\
-If you use the included epub-reader, it is a different story:\
-Calibre-Web unpacks the epub (which are normal zip files) to a folder on the server which is accessible by the browser. Then Calibre-Web sends the reader page to the browser. The browser starts the epub-reader JavaScript file, which itself starts to build up the webpage you see. During that process, the file contents of the epub file are loaded into the browser. The content is just normal html pages, which can include stylesheet files and JavaScript files. So if there is malicious code included the epub, or links to JavaScript code, the browser (if not prevented somehow) will start to interpret it.
-
-If you are not sure, you could rename the epub to zip open it and search for js-code and delete it, and afterwards rename it to epub again. Also tools like the [Sigil Epub Editor](https://github.com/Sigil-Ebook/Sigil) could help to dig deeper into the suspicious books.
+Virtual libraries are implemented as searches in Calibre's own query language. Supporting them would require reimplementing core Calibre search behavior, which is currently outside Calibre-Web's scope.
 
 
-### What to do if cover pictures are not extracted from PDF files:
+### What is the maximum file size that can be uploaded through Calibre-Web?
 
-Symptom: Calibre-Web logs a message like: `WARNING - PDF extraction forbidden by ImageMagick policy: not authorized '/tmp/calibre_web/xxxxxxxxxxxxxxxxxx' @ error/constitute.c/ReadImage/412` during upload of PDF files.
-ImageMagick recently changed their security policy, they now deny per default PDF operations, so covers can't be extracted anymore, you have to allow it in the policy.xml file of ImageMagick (located in /etc/Imagemagick-6) by changing line:
+Calibre-Web can run with Tornado or Gevent, depending on your installation.
+When running with Tornado, the configured request buffer is about 200 MB.
+With Gevent, Calibre-Web itself does not enforce that same fixed upload limit, but reverse proxies/web servers in front of it often do. See the [Reverse Proxy configuration page](https://github.com/janeczku/calibre-web/wiki/Setup-Reverse-Proxy), especially the Nginx examples (`client_max_body_size`) for increasing upload limits.
+
+
+### My file is smaller than 200 MB, but I get a "413 - Request Entity Too Large" error. Why?
+
+If you are using a proxy or reverse proxy, it must also allow the upload size. Check proxy/web-server upload/body-size limits and increase them accordingly.
+See the [Reverse Proxy configuration page](https://github.com/janeczku/calibre-web/wiki/Setup-Reverse-Proxy), especially the Nginx examples (`client_max_body_size`) for increasing upload limits.
+For other reverse proxies, this generic 413 overview can also help: [https://www.keycdn.com/support/413-request-entity-too-large](https://www.keycdn.com/support/413-request-entity-too-large).
+
+
+### Can Calibre-Web execute malicious code in an EPUB?
+
+If you only organize EPUBs with Calibre-Web, their content is not executed.\
+If you use the included EPUB reader, it is different:\
+Calibre-Web unpacks the EPUB (a ZIP container) and serves its content to your browser. The browser then renders HTML/CSS/JavaScript from the book content.
+So if malicious JavaScript is embedded (or linked) in the EPUB, the browser may interpret it unless browser-side protections prevent it.
+
+If you are unsure, inspect the EPUB as a ZIP file and review/remove suspicious scripts, or use tools like the [Sigil EPUB Editor](https://github.com/Sigil-Ebook/Sigil).
+
+
+### What can I do if cover extraction from PDF files fails?
+
+Symptom: Calibre-Web logs a message like `WARNING - PDF extraction forbidden by ImageMagick policy: not authorized ...` during PDF uploads.
+ImageMagick security policy often blocks PDF operations by default. In that case, allow PDF read access in `policy.xml` by changing:
 `<policy domain="coder" rights="none" pattern="PDF" />`
 to
 `<policy domain="coder" rights="read" pattern="PDF" />`
 
-Calibre-Web has to be restarted after changing the policy.xml file. Covers should be extracted without error from uploaded PDF files.
+Calibre-Web must be restarted after changing `policy.xml`.
+Note: `policy.xml` is part of the ImageMagick installation and must be changed on the server where Calibre-Web is running. The ImageMagick policy file location varies by distribution and version.
 
 
-### Mass add books
+### How can I add many books at once?
 
-It's possible to upload several books at once by selecting more than one file. The limitation is the upload size of the Calibre-Web internal server (several hundred megabyte). Another possibility is via a normal shall script by watching a folder content. Prerequisites for the example below is an installed Calibre program. The script has to be called regularly (cron job). The script watches for content in the supervised path, calls Calibre to add the files in the folder to the library and deletes the files in the last step from the source folder.
+You can upload multiple books at once by selecting multiple files.
+When using multi-file upload, keep the maximum upload size limits in mind (see the upload-size/413 entries above).
+Another option is an external shell script that watches a folder and imports files via `calibredb`.
+The script below must be executed regularly (for example via cron) and requires Calibre to be installed.
 
 ```
 #!/bin/bash
@@ -99,82 +118,104 @@ fi
 For more information on automatically detecting new books and importing into your Calibre database, see [this guide](https://github.com/janeczku/calibre-web/wiki/Automatically-import-new-books-(Linux)).
 
 
-### Login Kobo
+### Why does Kobo Magic Link login fail on some setups?
 
-Kobo readers having problems using the internal web browser on non-standard ports. This means with the Calibre-Web standard port the magic login link normally doesn't work. As workaround Calibre-Web could be accessed via reverse proxy, or using the normal login method.
-
-
-### Non ASCII Filenames on disk
-
-Non ASCII Filenames, including author names (containing korean, chinese, ... characters) are changed to a transliterated representation. In newer versions ticking the setting "Convert non-English characters in title and author while saving to disk" will save the books with their original characters   
+Some Kobo devices have issues with the built-in browser when using non-standard ports.
+Use a reverse proxy on a standard HTTPS port (typically 443), or use the normal username/password login flow.
 
 
-### Invalid SSL configuration
+### How can I keep non-ASCII filenames on disk?
 
-In case you entered invalid key files for accessing Calibre-Web through https, the ssl configuration can be overridden using the commandline arguments "-c" and "-k". The file locations can than be corrected in the web-UI.
-
-### Arrange and fill Shelves 
-
-Shelves can be filled book by book on the corresponding detail page. Books can also be mass added from the result of an advanced search. The third option for adding many books at one time to a shelf is using a script like the [cps-mass-adder script](https://github.com/OzzieIsaacs/cps-shelf-adder). The order of books in a shelf can be rearranged on the shelf edit page via drag 'n drop. 
+To keep original non-ASCII characters (for example Korean/Chinese author names), disable the setting **Convert non-English characters in title and author while saving to disk**.
 
 
-### Send to kindle with guest account
+### How can I recover from an invalid SSL configuration?
 
-In a one-user use case you can use the guest account for sending ebooks to kindle. In this case please add a kindle-email to the guest account; afterwards the "send to kindle" button appears for the guest user. If more than one user is accessing the guest account this will not work, as you can only have one kindle-email linked to a user.
+If you configured invalid certificate/key paths for HTTPS, you can override them via command-line options `-c` and `-k`, then correct the paths in the web UI.
 
 
-### Link Read Status to Calibre Custom Column
+### How can I arrange and fill shelves?
 
-In a single-user Calibre installation you can use a boolean custom column to keep track of your read and unread books. Calibre-Web can do the following. You can link the Calibre status to the read/unread status in Calibre-Web. As mentioned above this only works in a SINGLE USER use-case. If you have more than one user in Calibre-Web this will cause trouble, because the read/unread status is used for all users, so if one user ticks a book as read, all users will see this book as read. In a multiuser Calibre-Web use case it's absolutely mandatory not to use this feature.\
-How to use the feature?
-1. Open Calibre (the Desktop program) and create a boolean custom column name it accordingly (e.g. Read Status)
-2. Calibre will ask you for a restart to apply the change. Afterwards please close Calibre
-3. For safety reasons it's recommended to restart Calibre-Web
-4. Log in to Calibre-Web as admin and go to Admin->UI configuration->View Configuration
-5. The field "Link read/unread status to Calibre column" should now offer a selection of all boolean custom columns of the corresponding Calibre library, select the appropriate entry and save
-The read/unread status is now identical in Calibre and Calibre-Web
- 
+You can add books one by one on the book detail page, or add many books from advanced-search results.
+For automated bulk assignment, you can use scripts such as the [cps-shelf-adder script](https://github.com/OzzieIsaacs/cps-shelf-adder).
+Shelf order can be changed on the shelf edit page via drag and drop.
 
-### How to handle Multiple Calibre Libraries
 
-The recommended way for handling multiple libraries is to start multiple instances of Calibre-Web. Instead of having several copies of the Calibre-Web code, command line options can be used for this. First start Calibre-Web with the normal command:\
+### Can I use "Send to eReader" with the guest account?
+
+In a single-user setup, you can use the guest account for sending books with **Send to eReader** by setting an eReader email address on the guest account.
+This does not work well for multiple people sharing one guest account, because only one eReader email address can be linked per user.
+
+
+### How does "Link Read Status to Calibre Custom Column" work?
+
+In a single-user Calibre setup, you can use a Boolean custom column to track read/unread status and link it to Calibre-Web.
+This only works correctly in a single-user setup. In multi-user setups, this shared column causes conflicts because one user's read-state changes become visible to all users.\
+How to use the feature:
+1. Open Calibre (desktop app), create a Boolean custom column, and name it accordingly (for example `Read Status`).
+2. Restart Calibre when prompted, then close it.
+3. Restart Calibre-Web.
+4. Log in to Calibre-Web as admin and go to `Admin -> UI Configuration -> View Configuration`.
+5. In **Link read/unread status to Calibre column**, choose the matching Boolean custom column and save.
+
+Read/unread status is now identical in Calibre and Calibre-Web.
+
+
+### How can I handle multiple Calibre libraries?
+
+The recommended way is to run multiple Calibre-Web instances.
+Instead of maintaining multiple code copies, use command-line options and separate settings databases. First, start Calibre-Web normally:\
 `python3 [path to calibre-web]/cps.py`\
-Configure the path to the metadata.db, set the logfile to a new filename (e.g. instance1.log) and change the port to e.g. 8084. Now stop Calibre-Web rename the newly generated app.db to e.g. instance1.db. Repeat this procedure for every instance you want to run. At the end start all instance with the commandline-parameter -p:
+Configure the metadata.db path, set a unique logfile (for example `instance1.log`), and set a unique port (for example `8084`).
+Then stop Calibre-Web and rename the generated `app.db` to something like `instance1.db`.
+Repeat this for each instance you want to run. Then start all instances with `-p`:
 ```
-nohup python3 [path to calibre-web]cps.py -p /[path to calibre-web instance1.db]
-nohup python3 [path to calibre-web]cps.py -p /[path to calibre-web instance2.db]
+nohup python3 [path to calibre-web]/cps.py -p /[path to calibre-web]/instance1.db
+nohup python3 [path to calibre-web]/cps.py -p /[path to calibre-web]/instance2.db
 ...
-nohup python3 [path to calibre-web]cps.py -p /[path to calibre-web instanceN.db]
+nohup python3 [path to calibre-web]/cps.py -p /[path to calibre-web]/instanceN.db
 ```
-The command nohup puts the command to the background, so all instances can be started at once. Another option would be using several terminal windows. The final solution would be creating different service files for the different instances. All instances will be accessible afterwards with different port addresses like:\
-127.0.0.1:8084 for instance1, 127.0.0.1:8085 for instance2 and so on. This procedure can also be used for Windows with the usual adoptions (command console/batch program instead of terminal, task planer instead of service script).
+`nohup` puts the process in the background.
+For persistent setups, create separate service files for each instance.
+Each instance should use a different local port (for example `127.0.0.1:8084`, `127.0.0.1:8085`, ...).
+On Windows, use equivalent mechanisms (for example batch/scripts and Task Scheduler).
 
-### Concurrent access (Calibre and Calibre-Web)
 
-If Calibre is started first, it normally blocks access to the metadata.db file and it's not possible to start Calibre-Web afterwards. If Calibre-Web is started first it's possible to access the metadata.db file via Calibre later. If Calibre and Calibre-Web are changing book-metadata at the same time this can lead to unpredictable result.
+### Can Calibre and Calibre-Web access the same library at the same time?
 
-### How to upload Covers in other formats than jpg?
+If Calibre starts first, it often locks `metadata.db`, and Calibre-Web may fail to start.
+If both applications modify metadata concurrently, conflicts and unpredictable results can occur.
 
-Other cover formats than jpg can be uploaded using the "upload from local drive" function on the edit book page. If "pillow" is installed, other file formats like png can be converted to jpg and used as cover.
 
-### How many books are displayed on Random/Discover section
+### How can I upload covers in formats other than JPG?
 
-The random books page is generated new upon each call to the page (also valid for the opds feed). The random page therefore has no next page and the number of books displayed there is equal to the setting books per page
+Use **Upload from local drive** on the edit-book page.
+For non-JPG cover formats (for example PNG/WEBP/BMP), Calibre-Web requires **Wand** and an **ImageMagick** installation to convert them to JPG.
+Without Wand/ImageMagick, only `jpg`/`jpeg` cover uploads are supported.
 
-### Which picture formats are supported in the comic reader?
 
-The comic reader supports currently jpg, jpeg, png, gif (but not animated ones) and svg.
+### How many books are displayed in the Random/Discover section?
 
-### Which types of Custom columns are supported?
+The random books page is generated on each request (also for OPDS).
+It has no next page, and the number of books shown equals the configured **Books per page** value.
 
-All types of custom columns are supported except the two "Columns Build from other Columns". From the "Long text, like comments..." column only the HTML formatted version is supported.
 
-### How to access a opds link for a given shelf
-You can directly access a given shelf as an opds library.
+### Which image formats are supported in the comic reader?
 
-You can use the following type of link:
+The comic reader currently supports `jpg`, `jpeg`, `png`, `gif` (non-animated), and `svg`.
+
+
+### Which types of custom columns are supported?
+
+All custom-column types are supported except the two "Columns built from other columns" types.
+For "Long text, like comments...", only the HTML-formatted variant is supported.
+
+
+### How do I access an OPDS link for a specific shelf?
+
+You can directly access a shelf as an OPDS feed:
 ```
 https://calibre-web.example.com/opds/shelf/{shelf_id}
 ```
 
-Be careful not adding any trailing slash to the url.
+Do not add a trailing slash to the URL.
