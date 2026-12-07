@@ -28,6 +28,7 @@ The following OPDS readers were tested successfully:
 - Chunky on iOS (mainly for comics)
 - TapTap Comic and Ebook Reader on iOS and Android
 - JustRead on iOS and Android
+- [BookShelves](https://getbookshelves.app/) on iOS, macOS and Android (login, catalog browsing, cover display and downloading work, tested with Calibre-Web 0.6.27)
 - Calibre-Companion on Android (book download and viewing book details are supported, even though it does not use all standard OPDS features). Download works only with anonymous browsing enabled.
 - Kybook 1/2/3 on iOS
 - Megareader on iOS (download seems not to work)
