@@ -6,6 +6,12 @@ Some hosting platforms provide specific documentation about Calibre Web installa
 
 [Install Calibre-Web from Marketplace](https://www.alwaysdata.com/en/marketplace/calibre-web/)
 
+## Cloud in a Bottle
+
+[Cloud in a Bottle](https://cloudinabottle.org/) offers one-click Calibre-Web installation on managed or self-hosted spaces.
+
+[Install Calibre-Web with Cloud in a Bottle](https://cloudinabottle.org/deploy/calibre-web)
+
 ## Cloudron
 [Cloudron](https://www.cloudron.io/) is a solution for self-hosting apps on a cloud server with one-click installs.
 
