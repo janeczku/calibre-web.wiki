@@ -17,6 +17,12 @@ Some hosting platforms provide specific documentation about Calibre Web installa
 
 [Install Calibre-Web from Cloudron Store](https://www.cloudron.io/store/index.html)
 
+## Weeny Cloud
+
+[Weeny Cloud](https://weeny.cloud/) offers one-click installation of Calibre-Web using Docker on a cloud VM, with private HTTPS access and persistent storage for the library and app configuration.
+
+[Install Calibre-Web on Weeny Cloud](https://weeny.cloud/deploy/calibre-web)
+
 ## Yunohost
 
 [Yunohost](https://yunohost.org/en/whatsyunohost) is an operating system for self-hosting of applications on many kinds of hardware.
